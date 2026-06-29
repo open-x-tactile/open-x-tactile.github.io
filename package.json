@@ -1,0 +1,10 @@
+{
+  "name": "open-x-tactile-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:data": "node scripts/generate-site-data.js",
+    "serve": "python -m http.server 4173",
+    "start": "npm run build:data && python -m http.server 4173"
+  }
+}

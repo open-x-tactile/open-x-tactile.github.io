@@ -1,0 +1,23 @@
+{
+    "name": "VisuoTactile_QINGLOONG",
+    "url": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+    ],
+    "version": "1.0.0",
+    "description": "Open-Sourced tactile manipulation data from OpenLoong-Community/visuo-tactile, processed by FTP-1 project.",
+    "type": "gripper",
+    "sensor_image": ["ViTaiGF"],
+    "sensor_array": [],
+    "sensor_state": [],
+    "task": 3,
+    "trajectory": 447,
+    "frame": 723621,
+    "contact": ["ycb24@mails.tsinghua.edu.cn"],
+    "reference": {
+        "paper": "OpenLoong-Community/visual_tactile",
+        "website": "https://www.modelscope.cn/datasets/OpenLoong-Community/visuo-tactile",
+        "authors": "OpenLoong-Community"
+    },
+    "code_trigger": "FTP_1_Source" 
+}

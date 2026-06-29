@@ -1,0 +1,23 @@
+{
+    "name": "RH20TCfg5Franka",
+    "url": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+    ],
+    "version": "1.0.0",
+    "description": "Open-Sourced tactile manipulation data from RH20T paper, processed by FTP-1 project.",
+    "type": "gripper",
+    "sensor_image": [],
+    "sensor_array": [],
+    "sensor_state": ["FrankaTorque"],
+    "task": 95,
+    "trajectory": 753,
+    "frame": 450888,
+    "contact": ["ycb24@mails.tsinghua.edu.cn"],
+    "reference": {
+        "paper": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot",
+        "website": "https://rh20t.github.io/",
+        "authors": "Hao-Shu Fang, Hongjie Fang, Zhenyu Tang, Jirong Liu, Chenxi Wang, Junbo Wang, Haoyi Zhu, Cewu Lu."
+    },
+    "code_trigger": "FTP_1_Source" 
+}

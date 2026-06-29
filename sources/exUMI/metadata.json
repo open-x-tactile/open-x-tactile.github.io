@@ -1,0 +1,23 @@
+{
+    "name": "exUMI",
+    "url": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+    ],
+    "version": "1.0.0",
+    "description": "Open-Sourced tactile manipulation data from exUMI paper, processed by FTP-1 project.",
+    "type": "gripper",
+    "sensor_image": ["exUMI"],
+    "sensor_array": [],
+    "sensor_state": [],
+    "task": 8,
+    "trajectory": 1660,
+    "frame": 716057,
+    "contact": ["ycb24@mails.tsinghua.edu.cn"],
+    "reference": {
+        "paper": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+        "website": "https://silicx.github.io/exUMI/",
+        "authors": "Yue Xu, Litao Wei, Pengyu An, Qingyu Zhang, Yong-Lu Li."
+    },
+    "code_trigger": "FTP_1_Source" 
+}

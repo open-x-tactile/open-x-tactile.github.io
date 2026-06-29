@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open-X-Tactile</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left" aria-hidden="true"></div>
+    <div class="page-glow page-glow-right" aria-hidden="true"></div>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#overview">Open-X-Tactile</a>
+        <nav class="topnav" aria-label="Primary">
+          <a href="#overview">Overview</a>
+          <a href="#statistics">Statistics</a>
+          <a href="#preview">Preview</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="app">
+        <section id="overview" class="section hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Open-X-Tactile</p>
+            <h1 id="hero-title">Loading...</h1>
+            <p id="hero-slogan" class="hero-slogan"></p>
+            <p id="hero-description" class="hero-description"></p>
+            <div class="hero-actions">
+              <button id="open-contribute" class="button button-primary" type="button">Contribute Data</button>
+              <button class="button button-secondary" type="button" disabled>Downloader</button>
+              <button class="button button-secondary" type="button" disabled>Downloader Usage</button>
+            </div>
+            <div class="hero-footnote">
+              <span>Community-built tactile index</span>
+              <span>Cross-sensor, cross-platform</span>
+            </div>
+          </div>
+          <div class="hero-aside">
+            <div class="hero-panel white-panel">
+              <div class="hero-panel-head">
+                <p class="panel-kicker">Snapshot</p>
+                <p class="panel-caption">Current static summary built from the latest source snapshot.</p>
+              </div>
+              <div class="hero-panel-grid" id="hero-summary"></div>
+            </div>
+          </div>
+          <div class="hero-sensor-strip" aria-hidden="true">
+            <div class="hero-sensor-row hero-sensor-row-top" id="hero-sensor-row-top"></div>
+            <div class="hero-sensor-row hero-sensor-row-bottom" id="hero-sensor-row-bottom"></div>
+          </div>
+        </section>
+
+        <section id="statistics" class="section section-shell stats-section">
+          <div class="section-frame stats-frame">
+            <div class="section-head">
+              <p class="eyebrow">Statistics</p>
+              <h2>Dataset scale at a glance</h2>
+              <p>Browse rotating blocks to inspect the current scope of Open-X-Tactile.</p>
+            </div>
+
+            <div class="stats-carousel">
+              <div class="stats-stage" id="stats-stage"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="preview" class="section section-shell">
+          <div class="section-frame section-frame-strong">
+            <div class="section-head">
+              <p class="eyebrow">Preview</p>
+              <h2>Preview & Download</h2>
+              <p>Filter by data type, sensor kind, or sensor name with autocomplete support. Click to preview and download.</p>
+            </div>
+
+            <div class="filters white-panel">
+              <label class="filter-field filter-search">
+                <span>Data Source Name</span>
+                <input id="filter-dataset-name" list="dataset-suggestions" type="text" placeholder="Search data sources" />
+                <datalist id="dataset-suggestions"></datalist>
+              </label>
+
+              <label class="filter-field">
+                <span>Data Type</span>
+                <select id="filter-data-type">
+                  <option value="">All</option>
+                </select>
+              </label>
+
+              <label class="filter-field">
+                <span>Sensor Type</span>
+                <select id="filter-sensor-kind">
+                  <option value="">All</option>
+                </select>
+              </label>
+
+              <label class="filter-field filter-search">
+                <span>Sensor Name</span>
+                <input id="filter-sensor-name" list="sensor-suggestions" type="text" placeholder="Search sensors" />
+                <datalist id="sensor-suggestions"></datalist>
+              </label>
+            </div>
+
+            <div class="preview-meta">
+              <p id="preview-count"></p>
+              <div class="pager">
+                <button id="page-prev" class="button button-secondary" type="button">Previous</button>
+                <span id="page-status"></span>
+                <label class="pager-jump">
+                  <span>Go to</span>
+                  <input id="page-jump" type="number" min="1" step="1" inputmode="numeric" />
+                </label>
+                <button id="page-next" class="button button-secondary" type="button">Next</button>
+              </div>
+            </div>
+
+            <div class="preview-grid" id="preview-grid"></div>
+          </div>
+        </section>
+
+        <section id="contact" class="section section-shell">
+          <div class="section-frame">
+            <div class="section-head">
+              <p class="eyebrow">Contributed Institutions</p>
+              <h2>Community contributors</h2>
+              <p>A shared network of labs, teams, and contributors supporting the tactile data ecosystem.</p>
+            </div>
+
+            <div class="white-panel marquee-shell">
+              <div class="institution-marquee" id="institution-marquee"></div>
+            </div>
+
+            <p id="maintainers" class="maintainers"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="contribute-modal" class="modal">
+      <div class="modal-card white-panel">
+        <button class="modal-close" data-close-modal type="button" aria-label="Close">&times;</button>
+        <p class="eyebrow">Contribute Data</p>
+        <h3>Submission format</h3>
+        <div id="contribute-modal-copy"></div>
+
+        <div class="contribute-search">
+          <input id="contribute-sensor-input" list="contribute-sensor-suggestions" type="text" placeholder="Find an existing sensor name" />
+          <datalist id="contribute-sensor-suggestions"></datalist>
+        </div>
+
+        <div id="contribute-sensor-preview" class="sensor-preview-card"></div>
+      </div>
+    </dialog>
+
+    <dialog id="dataset-modal" class="modal">
+      <div class="modal-card white-panel modal-large">
+        <button class="modal-close" data-close-modal type="button" aria-label="Close">&times;</button>
+        <div id="dataset-modal-content"></div>
+      </div>
+    </dialog>
+
+    <script src="./site-data.js"></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
