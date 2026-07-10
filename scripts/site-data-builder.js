@@ -28,6 +28,14 @@ function toUniqueSorted(items) {
   return [...new Set(items.filter(Boolean))].sort((a, b) => a.localeCompare(b));
 }
 
+function normalizeLabels(labels) {
+  if (!Array.isArray(labels)) {
+    return [];
+  }
+
+  return [...new Set(labels.map((label) => String(label || "").trim()).filter(Boolean))];
+}
+
 function readKeeper(root) {
   const keeperFile = path.join(root, "keeper.json");
   return fileExists(keeperFile) ? readJson(keeperFile) : {};
@@ -188,6 +196,7 @@ function buildDataset(sourcesDir, sensorsDir, dirName) {
     trajectory: Number(meta.trajectory || 0),
     frame: Number(meta.frame || 0),
     contact: Array.isArray(meta.contact) ? meta.contact : [],
+    labels: normalizeLabels(meta.label),
     reference: buildReference(meta.reference),
     codeTrigger: meta.code_trigger || "",
     sensors: {

@@ -13,6 +13,7 @@
     "task": 2,
     "trajectory": 140,
     "frame": 62977,
+    "label": [],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",

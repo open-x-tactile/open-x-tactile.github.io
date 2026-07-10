@@ -10,6 +10,7 @@
     "sensor_image": ["FreeTacMan"],
     "sensor_array": [],
     "sensor_state": [],
+    "label": ["umi"],
     "task": 44,
     "trajectory": 5015,
     "frame": 1345977,

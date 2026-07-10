@@ -10,6 +10,7 @@
     "sensor_image": ["ViTaiGF"],
     "sensor_array": [],
     "sensor_state": [],
+    "label": [],
     "task": 23,
     "trajectory": 3445,
     "frame": 4870941,

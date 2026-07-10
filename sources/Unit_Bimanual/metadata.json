@@ -13,6 +13,7 @@
     "task": 2,
     "trajectory": 380,
     "frame": 96248,
+    "label": [],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "UniT: Data Efficient Tactile Representation with Generalization to Unseen Objects",

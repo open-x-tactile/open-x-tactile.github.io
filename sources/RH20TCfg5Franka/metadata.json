@@ -13,6 +13,7 @@
     "task": 95,
     "trajectory": 753,
     "frame": 450888,
+    "label": [],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot",

@@ -95,10 +95,13 @@
                 </select>
               </label>
 
-              <label class="filter-field filter-search">
-                <span>Sensor Name</span>
-                <input id="filter-sensor-name" list="sensor-suggestions" type="text" placeholder="Search sensors" />
-                <datalist id="sensor-suggestions"></datalist>
+              <label class="filter-field filter-search filter-sensor-field">
+                <div class="filter-sensor-input-group">
+                  <span>Sensor Name</span>
+                  <input id="filter-sensor-name" list="sensor-suggestions" type="text" placeholder="Search sensors" />
+                  <datalist id="sensor-suggestions"></datalist>
+                </div>
+                <span id="filter-label-tags" class="filter-label-tags" aria-label="Dataset labels"></span>
               </label>
             </div>
 

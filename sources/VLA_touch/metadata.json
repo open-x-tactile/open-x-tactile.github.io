@@ -13,6 +13,7 @@
     "task": 6,
     "trajectory": 380,
     "frame": 28272,
+    "label": [],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback",

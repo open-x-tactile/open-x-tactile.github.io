@@ -13,6 +13,7 @@
     "task": 3,
     "trajectory": 447,
     "frame": 723621,
+    "label": [],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "OpenLoong-Community/visual_tactile",

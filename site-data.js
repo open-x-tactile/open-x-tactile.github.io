@@ -1,5 +1,5 @@
 window.__SITE_DATA__ = {
-  "generatedAt": "2026-06-29T13:17:55.669047Z",
+  "generatedAt": "2026-07-07T13:05:34.954Z",
   "overview": {
     "title": "Open-X-Tactile",
     "slogan": "Advancing generalist tactile policy through a unified open data ecosystem.",
@@ -45,36 +45,36 @@ window.__SITE_DATA__ = {
     "sensorCollectionRows": [
       {
         "items": [
-          "FrankaTorque",
-          "FlexivGripperTorque",
-          "FreeTacMan"
+          "ViTaiGF",
+          "exUMI",
+          "GelSightMini"
         ],
         "direction": "left",
         "duration": 16
       },
       {
         "items": [
-          "ViTaiGF",
-          "GelSightMini",
-          "uSkin"
+          "ATIAxia80M20",
+          "SharpaWave",
+          "FrankaTorque"
         ],
         "direction": "right",
         "duration": 18
       },
       {
         "items": [
-          "ViTaMIn",
-          "SharpaWave",
-          "ATIAxia80M20"
+          "MCTac",
+          "FlexivGripperTorque",
+          "FreeTacMan"
         ],
         "direction": "left",
         "duration": 20
       },
       {
         "items": [
-          "exUMI",
           "InspireHand",
-          "MCTac"
+          "ViTaMIn",
+          "uSkin"
         ],
         "direction": "right",
         "duration": 22
@@ -83,19 +83,19 @@ window.__SITE_DATA__ = {
     "datasetCollectionRows": [
       {
         "items": [
-          "RDP",
-          "VLA_Touch",
-          "VisuoTactile_D_WHEEL",
-          "Unit_Bimanual"
+          "VisuoTactile_QINGLOONG",
+          "Unit_Bimanual",
+          "FreeTacMan",
+          "Sharpa_FTP1"
         ],
         "direction": "left",
         "duration": 20
       },
       {
         "items": [
+          "RDP",
           "ViTaMIn",
           "RH20TCfg7Tactile",
-          "MotionTrans",
           "Unit"
         ],
         "direction": "right",
@@ -103,19 +103,19 @@ window.__SITE_DATA__ = {
       },
       {
         "items": [
-          "RDP_Bimanual",
-          "FreeTacMan",
-          "VisuoTactile_QINGLOONG",
-          "RH20TCfg5Franka"
+          "MotionTrans",
+          "VLA_Touch",
+          "RH20TCfg5Franka",
+          "VisuoTactile_D_WHEEL"
         ],
         "direction": "left",
         "duration": 24
       },
       {
         "items": [
-          "RH20TCfg6ATIAxia",
           "exUMI",
-          "Sharpa_FTP1"
+          "RDP_Bimanual",
+          "RH20TCfg6ATIAxia"
         ],
         "direction": "right",
         "duration": 26
@@ -150,6 +150,9 @@ window.__SITE_DATA__ = {
       "frame": 7902778,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [
+        "ego"
       ],
       "reference": [
         {
@@ -218,41 +221,131 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "FreeTacMan",
-      "name": "FreeTacMan",
-      "directory": "FreeTacMan",
+      "id": "MotionTrans",
+      "name": "MotionTrans",
+      "directory": "MotionTrans",
       "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from FreeTacMan paper, processed by FTP-1 project.",
+      "description": "Open-Sourced tactile manipulation data from MotionTrans paper, processed by FTP-1 project.",
+      "type": "dexhand",
+      "urls": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+      ],
+      "video": "sources/MotionTrans/video.mp4",
+      "task": 29,
+      "trajectory": 1768,
+      "frame": 321132,
+      "contact": [
+        "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [
+        "ego"
+      ],
+      "reference": [
+        {
+          "label": "Paper",
+          "value": "MotionTrans: Human VR Data Enable Motion-Level Learning for Robotic Manipulation Policies"
+        },
+        {
+          "label": "Website",
+          "value": "https://motiontrans.github.io/"
+        },
+        {
+          "label": "Authors",
+          "value": "Chengbo Yuan, Rui Zhou, Mengzhen Liu, Yingdong Hu, Shengjie Wang, Li Yi, Chuan Wen, Shanghang Zhang, Yang Gao."
+        }
+      ],
+      "codeTrigger": "FTP_1_Source",
+      "sensors": {
+        "image": [],
+        "array": [],
+        "state": [
+          "InspireHand"
+        ]
+      },
+      "sensorKinds": [
+        "state"
+      ],
+      "sensorNames": [
+        "InspireHand"
+      ],
+      "sensorDetails": [
+        {
+          "name": "InspireHand",
+          "kind": "state",
+          "image": "sources/00_sensors/InspireHand.png"
+        }
+      ],
+      "metadataOrder": [
+        {
+          "label": "Name",
+          "value": "MotionTrans"
+        },
+        {
+          "label": "Data Type",
+          "value": "dexhand"
+        },
+        {
+          "label": "Sensor State",
+          "value": "InspireHand"
+        },
+        {
+          "label": "Task",
+          "value": "29"
+        },
+        {
+          "label": "Trajectory",
+          "value": "1768"
+        },
+        {
+          "label": "Frame",
+          "value": "321132"
+        },
+        {
+          "label": "Contact",
+          "value": "ycb24@mails.tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "id": "ViTaMIn",
+      "name": "ViTaMIn",
+      "directory": "ViTaMIn",
+      "version": "1.0.0",
+      "description": "Open-Sourced tactile manipulation data from ViTaMIn paper, processed by FTP-1 project.",
       "type": "gripper",
       "urls": [
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/FreeTacMan/video.mp4",
-      "task": 44,
-      "trajectory": 5015,
-      "frame": 1345977,
+      "video": "sources/ViTaMIn/video.mp4",
+      "task": 6,
+      "trajectory": 747,
+      "frame": 361339,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [
+        "umi"
       ],
       "reference": [
         {
           "label": "Paper",
-          "value": "FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation"
+          "value": "ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface"
         },
         {
           "label": "Website",
-          "value": "https://opendrivelab.com/FreeTacMan"
+          "value": "https://chuanyune.github.io/ViTaMIn_page/"
         },
         {
           "label": "Authors",
-          "value": "Longyan Wu, Checheng Yu, Jieji Ren, Li Chen, Yufei Jiang, Ran Huang, Guoying Gu, Hongyang Li."
+          "value": "Fangchen Liu, Chuanyu Li, Yihua Qin, Jing Xu, Pieter Abbeel, Rui Chen."
         }
       ],
       "codeTrigger": "FTP_1_Source",
       "sensors": {
         "image": [
-          "FreeTacMan"
+          "ViTaMIn"
         ],
         "array": [],
         "state": []
@@ -261,19 +354,19 @@ window.__SITE_DATA__ = {
         "image"
       ],
       "sensorNames": [
-        "FreeTacMan"
+        "ViTaMIn"
       ],
       "sensorDetails": [
         {
-          "name": "FreeTacMan",
+          "name": "ViTaMIn",
           "kind": "image",
-          "image": "sources/00_sensors/FreeTacMan.png"
+          "image": "sources/00_sensors/ViTaMIn.png"
         }
       ],
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "FreeTacMan"
+          "value": "ViTaMIn"
         },
         {
           "label": "Data Type",
@@ -281,19 +374,189 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Sensor Image",
-          "value": "FreeTacMan"
+          "value": "ViTaMIn"
         },
         {
           "label": "Task",
-          "value": "44"
+          "value": "6"
         },
         {
           "label": "Trajectory",
-          "value": "5015"
+          "value": "747"
         },
         {
           "label": "Frame",
-          "value": "1345977"
+          "value": "361339"
+        },
+        {
+          "label": "Contact",
+          "value": "ycb24@mails.tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "id": "Unit_Bimanual",
+      "name": "Unit_Bimanual",
+      "directory": "Unit_Bimanual",
+      "version": "1.0.0",
+      "description": "Open-Sourced tactile manipulation data from UniT paper, processed by FTP-1 project.",
+      "type": "gripper",
+      "urls": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+      ],
+      "video": "sources/Unit_Bimanual/video.mp4",
+      "task": 2,
+      "trajectory": 380,
+      "frame": 96248,
+      "contact": [
+        "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [],
+      "reference": [
+        {
+          "label": "Paper",
+          "value": "UniT: Data Efficient Tactile Representation with Generalization to Unseen Objects"
+        },
+        {
+          "label": "Website",
+          "value": "https://zhengtongxu.github.io/unit-website/"
+        },
+        {
+          "label": "Authors",
+          "value": "Zhengtong Xu, Raghava Uppuluri, Xinwei Zhang, Cael Fitch, Philip Glen Crandall, Wan Shou, Dongyi Wang, Yu She."
+        }
+      ],
+      "codeTrigger": "FTP_1_Source",
+      "sensors": {
+        "image": [
+          "GelSightMini"
+        ],
+        "array": [],
+        "state": []
+      },
+      "sensorKinds": [
+        "image"
+      ],
+      "sensorNames": [
+        "GelSightMini"
+      ],
+      "sensorDetails": [
+        {
+          "name": "GelSightMini",
+          "kind": "image",
+          "image": "sources/00_sensors/GelSightMini.png"
+        }
+      ],
+      "metadataOrder": [
+        {
+          "label": "Name",
+          "value": "Unit_Bimanual"
+        },
+        {
+          "label": "Data Type",
+          "value": "gripper"
+        },
+        {
+          "label": "Sensor Image",
+          "value": "GelSightMini"
+        },
+        {
+          "label": "Task",
+          "value": "2"
+        },
+        {
+          "label": "Trajectory",
+          "value": "380"
+        },
+        {
+          "label": "Frame",
+          "value": "96248"
+        },
+        {
+          "label": "Contact",
+          "value": "ycb24@mails.tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "id": "RH20TCfg5Franka",
+      "name": "RH20TCfg5Franka",
+      "directory": "RH20TCfg5Franka",
+      "version": "1.0.0",
+      "description": "Open-Sourced tactile manipulation data from RH20T paper, processed by FTP-1 project.",
+      "type": "gripper",
+      "urls": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+      ],
+      "video": "sources/RH20TCfg5Franka/video.mp4",
+      "task": 95,
+      "trajectory": 753,
+      "frame": 450888,
+      "contact": [
+        "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [],
+      "reference": [
+        {
+          "label": "Paper",
+          "value": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot"
+        },
+        {
+          "label": "Website",
+          "value": "https://rh20t.github.io/"
+        },
+        {
+          "label": "Authors",
+          "value": "Hao-Shu Fang, Hongjie Fang, Zhenyu Tang, Jirong Liu, Chenxi Wang, Junbo Wang, Haoyi Zhu, Cewu Lu."
+        }
+      ],
+      "codeTrigger": "FTP_1_Source",
+      "sensors": {
+        "image": [],
+        "array": [],
+        "state": [
+          "FrankaTorque"
+        ]
+      },
+      "sensorKinds": [
+        "state"
+      ],
+      "sensorNames": [
+        "FrankaTorque"
+      ],
+      "sensorDetails": [
+        {
+          "name": "FrankaTorque",
+          "kind": "state",
+          "image": "sources/00_sensors/FrankaTorque.png"
+        }
+      ],
+      "metadataOrder": [
+        {
+          "label": "Name",
+          "value": "RH20TCfg5Franka"
+        },
+        {
+          "label": "Data Type",
+          "value": "gripper"
+        },
+        {
+          "label": "Sensor State",
+          "value": "FrankaTorque"
+        },
+        {
+          "label": "Task",
+          "value": "95"
+        },
+        {
+          "label": "Trajectory",
+          "value": "753"
+        },
+        {
+          "label": "Frame",
+          "value": "450888"
         },
         {
           "label": "Contact",
@@ -319,6 +582,7 @@ window.__SITE_DATA__ = {
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
@@ -406,41 +670,44 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "Unit",
-      "name": "Unit",
-      "directory": "Unit",
+      "id": "exUMI",
+      "name": "exUMI",
+      "directory": "exUMI",
       "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from UniT paper, processed by FTP-1 project.",
+      "description": "Open-Sourced tactile manipulation data from exUMI paper, processed by FTP-1 project.",
       "type": "gripper",
       "urls": [
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/Unit/video.mp4",
-      "task": 1,
-      "trajectory": 170,
-      "frame": 38585,
+      "video": "sources/exUMI/video.mp4",
+      "task": 8,
+      "trajectory": 1660,
+      "frame": 716057,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [
+        "umi"
       ],
       "reference": [
         {
           "label": "Paper",
-          "value": "UniT: Data Efficient Tactile Representation with Generalization to Unseen Objects"
+          "value": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation"
         },
         {
           "label": "Website",
-          "value": "https://zhengtongxu.github.io/unit-website/"
+          "value": "https://silicx.github.io/exUMI/"
         },
         {
           "label": "Authors",
-          "value": "Zhengtong Xu, Raghava Uppuluri, Xinwei Zhang, Cael Fitch, Philip Glen Crandall, Wan Shou, Dongyi Wang, Yu She."
+          "value": "Yue Xu, Litao Wei, Pengyu An, Qingyu Zhang, Yong-Lu Li."
         }
       ],
       "codeTrigger": "FTP_1_Source",
       "sensors": {
         "image": [
-          "GelSightMini"
+          "exUMI"
         ],
         "array": [],
         "state": []
@@ -449,19 +716,19 @@ window.__SITE_DATA__ = {
         "image"
       ],
       "sensorNames": [
-        "GelSightMini"
+        "exUMI"
       ],
       "sensorDetails": [
         {
-          "name": "GelSightMini",
+          "name": "exUMI",
           "kind": "image",
-          "image": "sources/00_sensors/GelSightMini.png"
+          "image": "sources/00_sensors/exUMI.png"
         }
       ],
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "Unit"
+          "value": "exUMI"
         },
         {
           "label": "Data Type",
@@ -469,19 +736,19 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Sensor Image",
-          "value": "GelSightMini"
+          "value": "exUMI"
         },
         {
           "label": "Task",
-          "value": "1"
+          "value": "8"
         },
         {
           "label": "Trajectory",
-          "value": "170"
+          "value": "1660"
         },
         {
           "label": "Frame",
-          "value": "38585"
+          "value": "716057"
         },
         {
           "label": "Contact",
@@ -507,6 +774,7 @@ window.__SITE_DATA__ = {
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
@@ -594,287 +862,36 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "MotionTrans",
-      "name": "MotionTrans",
-      "directory": "MotionTrans",
+      "id": "Unit",
+      "name": "Unit",
+      "directory": "Unit",
       "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from MotionTrans paper, processed by FTP-1 project.",
-      "type": "dexhand",
-      "urls": [
-        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
-        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
-      ],
-      "video": "sources/MotionTrans/video.mp4",
-      "task": 29,
-      "trajectory": 1768,
-      "frame": 321132,
-      "contact": [
-        "ycb24@mails.tsinghua.edu.cn"
-      ],
-      "reference": [
-        {
-          "label": "Paper",
-          "value": "MotionTrans: Human VR Data Enable Motion-Level Learning for Robotic Manipulation Policies"
-        },
-        {
-          "label": "Website",
-          "value": "https://motiontrans.github.io/"
-        },
-        {
-          "label": "Authors",
-          "value": "Chengbo Yuan, Rui Zhou, Mengzhen Liu, Yingdong Hu, Shengjie Wang, Li Yi, Chuan Wen, Shanghang Zhang, Yang Gao."
-        }
-      ],
-      "codeTrigger": "FTP_1_Source",
-      "sensors": {
-        "image": [],
-        "array": [],
-        "state": [
-          "InspireHand"
-        ]
-      },
-      "sensorKinds": [
-        "state"
-      ],
-      "sensorNames": [
-        "InspireHand"
-      ],
-      "sensorDetails": [
-        {
-          "name": "InspireHand",
-          "kind": "state",
-          "image": "sources/00_sensors/InspireHand.png"
-        }
-      ],
-      "metadataOrder": [
-        {
-          "label": "Name",
-          "value": "MotionTrans"
-        },
-        {
-          "label": "Data Type",
-          "value": "dexhand"
-        },
-        {
-          "label": "Sensor State",
-          "value": "InspireHand"
-        },
-        {
-          "label": "Task",
-          "value": "29"
-        },
-        {
-          "label": "Trajectory",
-          "value": "1768"
-        },
-        {
-          "label": "Frame",
-          "value": "321132"
-        },
-        {
-          "label": "Contact",
-          "value": "ycb24@mails.tsinghua.edu.cn"
-        }
-      ]
-    },
-    {
-      "id": "RH20TCfg6ATIAxia",
-      "name": "RH20TCfg6ATIAxia",
-      "directory": "RH20TCfg6ATIAxia",
-      "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from RH20T paper, processed by FTP-1 project.",
+      "description": "Open-Sourced tactile manipulation data from UniT paper, processed by FTP-1 project.",
       "type": "gripper",
       "urls": [
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/RH20TCfg6ATIAxia/video.mp4",
-      "task": 110,
-      "trajectory": 1251,
-      "frame": 669055,
+      "video": "sources/Unit/video.mp4",
+      "task": 1,
+      "trajectory": 170,
+      "frame": 38585,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
-          "value": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot"
+          "value": "UniT: Data Efficient Tactile Representation with Generalization to Unseen Objects"
         },
         {
           "label": "Website",
-          "value": "https://rh20t.github.io/"
+          "value": "https://zhengtongxu.github.io/unit-website/"
         },
         {
           "label": "Authors",
-          "value": "Hao-Shu Fang, Hongjie Fang, Zhenyu Tang, Jirong Liu, Chenxi Wang, Junbo Wang, Haoyi Zhu, Cewu Lu."
-        }
-      ],
-      "codeTrigger": "FTP_1_Source",
-      "sensors": {
-        "image": [],
-        "array": [],
-        "state": [
-          "ATIAxia80M20"
-        ]
-      },
-      "sensorKinds": [
-        "state"
-      ],
-      "sensorNames": [
-        "ATIAxia80M20"
-      ],
-      "sensorDetails": [
-        {
-          "name": "ATIAxia80M20",
-          "kind": "state",
-          "image": "sources/00_sensors/ATIAxia80M20.png"
-        }
-      ],
-      "metadataOrder": [
-        {
-          "label": "Name",
-          "value": "RH20TCfg6ATIAxia"
-        },
-        {
-          "label": "Data Type",
-          "value": "gripper"
-        },
-        {
-          "label": "Sensor State",
-          "value": "ATIAxia80M20"
-        },
-        {
-          "label": "Task",
-          "value": "110"
-        },
-        {
-          "label": "Trajectory",
-          "value": "1251"
-        },
-        {
-          "label": "Frame",
-          "value": "669055"
-        },
-        {
-          "label": "Contact",
-          "value": "ycb24@mails.tsinghua.edu.cn"
-        }
-      ]
-    },
-    {
-      "id": "RH20TCfg5Franka",
-      "name": "RH20TCfg5Franka",
-      "directory": "RH20TCfg5Franka",
-      "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from RH20T paper, processed by FTP-1 project.",
-      "type": "gripper",
-      "urls": [
-        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
-        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
-      ],
-      "video": "sources/RH20TCfg5Franka/video.mp4",
-      "task": 95,
-      "trajectory": 753,
-      "frame": 450888,
-      "contact": [
-        "ycb24@mails.tsinghua.edu.cn"
-      ],
-      "reference": [
-        {
-          "label": "Paper",
-          "value": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot"
-        },
-        {
-          "label": "Website",
-          "value": "https://rh20t.github.io/"
-        },
-        {
-          "label": "Authors",
-          "value": "Hao-Shu Fang, Hongjie Fang, Zhenyu Tang, Jirong Liu, Chenxi Wang, Junbo Wang, Haoyi Zhu, Cewu Lu."
-        }
-      ],
-      "codeTrigger": "FTP_1_Source",
-      "sensors": {
-        "image": [],
-        "array": [],
-        "state": [
-          "FrankaTorque"
-        ]
-      },
-      "sensorKinds": [
-        "state"
-      ],
-      "sensorNames": [
-        "FrankaTorque"
-      ],
-      "sensorDetails": [
-        {
-          "name": "FrankaTorque",
-          "kind": "state",
-          "image": "sources/00_sensors/FrankaTorque.png"
-        }
-      ],
-      "metadataOrder": [
-        {
-          "label": "Name",
-          "value": "RH20TCfg5Franka"
-        },
-        {
-          "label": "Data Type",
-          "value": "gripper"
-        },
-        {
-          "label": "Sensor State",
-          "value": "FrankaTorque"
-        },
-        {
-          "label": "Task",
-          "value": "95"
-        },
-        {
-          "label": "Trajectory",
-          "value": "753"
-        },
-        {
-          "label": "Frame",
-          "value": "450888"
-        },
-        {
-          "label": "Contact",
-          "value": "ycb24@mails.tsinghua.edu.cn"
-        }
-      ]
-    },
-    {
-      "id": "VLA_touch",
-      "name": "VLA_Touch",
-      "directory": "VLA_touch",
-      "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from VLA_Touch paper, processed by FTP-1 project.",
-      "type": "gripper",
-      "urls": [
-        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
-        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
-      ],
-      "video": "sources/VLA_touch/video.mp4",
-      "task": 6,
-      "trajectory": 380,
-      "frame": 28272,
-      "contact": [
-        "ycb24@mails.tsinghua.edu.cn"
-      ],
-      "reference": [
-        {
-          "label": "Paper",
-          "value": "VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback"
-        },
-        {
-          "label": "Website",
-          "value": "https://jxbi1010.github.io/vla-touch-gh-pages/"
-        },
-        {
-          "label": "Authors",
-          "value": "Jianxin Bi, Kevin Yuchen Ma, Ce Hao, Mike Zheng Shou, Harold Soh."
+          "value": "Zhengtong Xu, Raghava Uppuluri, Xinwei Zhang, Cael Fitch, Philip Glen Crandall, Wan Shou, Dongyi Wang, Yu She."
         }
       ],
       "codeTrigger": "FTP_1_Source",
@@ -901,7 +918,7 @@ window.__SITE_DATA__ = {
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "VLA_Touch"
+          "value": "Unit"
         },
         {
           "label": "Data Type",
@@ -913,15 +930,15 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Task",
-          "value": "6"
+          "value": "1"
         },
         {
           "label": "Trajectory",
-          "value": "380"
+          "value": "170"
         },
         {
           "label": "Frame",
-          "value": "28272"
+          "value": "38585"
         },
         {
           "label": "Contact",
@@ -930,9 +947,9 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "VisuoTactile_D_WHEEL",
-      "name": "VisuoTactile_D_WHEEL",
-      "directory": "VisuoTactile_D_WHEEL",
+      "id": "VisuoTactile_QINGLOONG",
+      "name": "VisuoTactile_QINGLOONG",
+      "directory": "VisuoTactile_QINGLOONG",
       "version": "1.0.0",
       "description": "Open-Sourced tactile manipulation data from OpenLoong-Community/visuo-tactile, processed by FTP-1 project.",
       "type": "gripper",
@@ -940,13 +957,14 @@ window.__SITE_DATA__ = {
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/VisuoTactile_D_WHEEL/video.mp4",
-      "task": 23,
-      "trajectory": 3445,
-      "frame": 4870941,
+      "video": "sources/VisuoTactile_QINGLOONG/video.mp4",
+      "task": 3,
+      "trajectory": 447,
+      "frame": 723621,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
@@ -985,7 +1003,7 @@ window.__SITE_DATA__ = {
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "VisuoTactile_D_WHEEL"
+          "value": "VisuoTactile_QINGLOONG"
         },
         {
           "label": "Data Type",
@@ -997,99 +1015,15 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Task",
-          "value": "23"
+          "value": "3"
         },
         {
           "label": "Trajectory",
-          "value": "3445"
+          "value": "447"
         },
         {
           "label": "Frame",
-          "value": "4870941"
-        },
-        {
-          "label": "Contact",
-          "value": "ycb24@mails.tsinghua.edu.cn"
-        }
-      ]
-    },
-    {
-      "id": "exUMI",
-      "name": "exUMI",
-      "directory": "exUMI",
-      "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from exUMI paper, processed by FTP-1 project.",
-      "type": "gripper",
-      "urls": [
-        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
-        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
-      ],
-      "video": "sources/exUMI/video.mp4",
-      "task": 8,
-      "trajectory": 1660,
-      "frame": 716057,
-      "contact": [
-        "ycb24@mails.tsinghua.edu.cn"
-      ],
-      "reference": [
-        {
-          "label": "Paper",
-          "value": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation"
-        },
-        {
-          "label": "Website",
-          "value": "https://silicx.github.io/exUMI/"
-        },
-        {
-          "label": "Authors",
-          "value": "Yue Xu, Litao Wei, Pengyu An, Qingyu Zhang, Yong-Lu Li."
-        }
-      ],
-      "codeTrigger": "FTP_1_Source",
-      "sensors": {
-        "image": [
-          "exUMI"
-        ],
-        "array": [],
-        "state": []
-      },
-      "sensorKinds": [
-        "image"
-      ],
-      "sensorNames": [
-        "exUMI"
-      ],
-      "sensorDetails": [
-        {
-          "name": "exUMI",
-          "kind": "image",
-          "image": "sources/00_sensors/exUMI.png"
-        }
-      ],
-      "metadataOrder": [
-        {
-          "label": "Name",
-          "value": "exUMI"
-        },
-        {
-          "label": "Data Type",
-          "value": "gripper"
-        },
-        {
-          "label": "Sensor Image",
-          "value": "exUMI"
-        },
-        {
-          "label": "Task",
-          "value": "8"
-        },
-        {
-          "label": "Trajectory",
-          "value": "1660"
-        },
-        {
-          "label": "Frame",
-          "value": "716057"
+          "value": "723621"
         },
         {
           "label": "Contact",
@@ -1115,6 +1049,7 @@ window.__SITE_DATA__ = {
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
@@ -1195,35 +1130,123 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "Unit_Bimanual",
-      "name": "Unit_Bimanual",
-      "directory": "Unit_Bimanual",
+      "id": "FreeTacMan",
+      "name": "FreeTacMan",
+      "directory": "FreeTacMan",
       "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from UniT paper, processed by FTP-1 project.",
+      "description": "Open-Sourced tactile manipulation data from FreeTacMan paper, processed by FTP-1 project.",
       "type": "gripper",
       "urls": [
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/Unit_Bimanual/video.mp4",
-      "task": 2,
-      "trajectory": 380,
-      "frame": 96248,
+      "video": "sources/FreeTacMan/video.mp4",
+      "task": 44,
+      "trajectory": 5015,
+      "frame": 1345977,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [
+        "umi"
       ],
       "reference": [
         {
           "label": "Paper",
-          "value": "UniT: Data Efficient Tactile Representation with Generalization to Unseen Objects"
+          "value": "FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation"
         },
         {
           "label": "Website",
-          "value": "https://zhengtongxu.github.io/unit-website/"
+          "value": "https://opendrivelab.com/FreeTacMan"
         },
         {
           "label": "Authors",
-          "value": "Zhengtong Xu, Raghava Uppuluri, Xinwei Zhang, Cael Fitch, Philip Glen Crandall, Wan Shou, Dongyi Wang, Yu She."
+          "value": "Longyan Wu, Checheng Yu, Jieji Ren, Li Chen, Yufei Jiang, Ran Huang, Guoying Gu, Hongyang Li."
+        }
+      ],
+      "codeTrigger": "FTP_1_Source",
+      "sensors": {
+        "image": [
+          "FreeTacMan"
+        ],
+        "array": [],
+        "state": []
+      },
+      "sensorKinds": [
+        "image"
+      ],
+      "sensorNames": [
+        "FreeTacMan"
+      ],
+      "sensorDetails": [
+        {
+          "name": "FreeTacMan",
+          "kind": "image",
+          "image": "sources/00_sensors/FreeTacMan.png"
+        }
+      ],
+      "metadataOrder": [
+        {
+          "label": "Name",
+          "value": "FreeTacMan"
+        },
+        {
+          "label": "Data Type",
+          "value": "gripper"
+        },
+        {
+          "label": "Sensor Image",
+          "value": "FreeTacMan"
+        },
+        {
+          "label": "Task",
+          "value": "44"
+        },
+        {
+          "label": "Trajectory",
+          "value": "5015"
+        },
+        {
+          "label": "Frame",
+          "value": "1345977"
+        },
+        {
+          "label": "Contact",
+          "value": "ycb24@mails.tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "id": "VLA_touch",
+      "name": "VLA_Touch",
+      "directory": "VLA_touch",
+      "version": "1.0.0",
+      "description": "Open-Sourced tactile manipulation data from VLA_Touch paper, processed by FTP-1 project.",
+      "type": "gripper",
+      "urls": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+      ],
+      "video": "sources/VLA_touch/video.mp4",
+      "task": 6,
+      "trajectory": 380,
+      "frame": 28272,
+      "contact": [
+        "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [],
+      "reference": [
+        {
+          "label": "Paper",
+          "value": "VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback"
+        },
+        {
+          "label": "Website",
+          "value": "https://jxbi1010.github.io/vla-touch-gh-pages/"
+        },
+        {
+          "label": "Authors",
+          "value": "Jianxin Bi, Kevin Yuchen Ma, Ce Hao, Mike Zheng Shou, Harold Soh."
         }
       ],
       "codeTrigger": "FTP_1_Source",
@@ -1250,7 +1273,7 @@ window.__SITE_DATA__ = {
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "Unit_Bimanual"
+          "value": "VLA_Touch"
         },
         {
           "label": "Data Type",
@@ -1262,7 +1285,7 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Task",
-          "value": "2"
+          "value": "6"
         },
         {
           "label": "Trajectory",
@@ -1270,7 +1293,7 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Frame",
-          "value": "96248"
+          "value": "28272"
         },
         {
           "label": "Contact",
@@ -1279,9 +1302,94 @@ window.__SITE_DATA__ = {
       ]
     },
     {
-      "id": "VisuoTactile_QINGLOONG",
-      "name": "VisuoTactile_QINGLOONG",
-      "directory": "VisuoTactile_QINGLOONG",
+      "id": "RH20TCfg6ATIAxia",
+      "name": "RH20TCfg6ATIAxia",
+      "directory": "RH20TCfg6ATIAxia",
+      "version": "1.0.0",
+      "description": "Open-Sourced tactile manipulation data from RH20T paper, processed by FTP-1 project.",
+      "type": "gripper",
+      "urls": [
+        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
+        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
+      ],
+      "video": "sources/RH20TCfg6ATIAxia/video.mp4",
+      "task": 110,
+      "trajectory": 1251,
+      "frame": 669055,
+      "contact": [
+        "ycb24@mails.tsinghua.edu.cn"
+      ],
+      "labels": [],
+      "reference": [
+        {
+          "label": "Paper",
+          "value": "RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot"
+        },
+        {
+          "label": "Website",
+          "value": "https://rh20t.github.io/"
+        },
+        {
+          "label": "Authors",
+          "value": "Hao-Shu Fang, Hongjie Fang, Zhenyu Tang, Jirong Liu, Chenxi Wang, Junbo Wang, Haoyi Zhu, Cewu Lu."
+        }
+      ],
+      "codeTrigger": "FTP_1_Source",
+      "sensors": {
+        "image": [],
+        "array": [],
+        "state": [
+          "ATIAxia80M20"
+        ]
+      },
+      "sensorKinds": [
+        "state"
+      ],
+      "sensorNames": [
+        "ATIAxia80M20"
+      ],
+      "sensorDetails": [
+        {
+          "name": "ATIAxia80M20",
+          "kind": "state",
+          "image": "sources/00_sensors/ATIAxia80M20.png"
+        }
+      ],
+      "metadataOrder": [
+        {
+          "label": "Name",
+          "value": "RH20TCfg6ATIAxia"
+        },
+        {
+          "label": "Data Type",
+          "value": "gripper"
+        },
+        {
+          "label": "Sensor State",
+          "value": "ATIAxia80M20"
+        },
+        {
+          "label": "Task",
+          "value": "110"
+        },
+        {
+          "label": "Trajectory",
+          "value": "1251"
+        },
+        {
+          "label": "Frame",
+          "value": "669055"
+        },
+        {
+          "label": "Contact",
+          "value": "ycb24@mails.tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "id": "VisuoTactile_D_WHEEL",
+      "name": "VisuoTactile_D_WHEEL",
+      "directory": "VisuoTactile_D_WHEEL",
       "version": "1.0.0",
       "description": "Open-Sourced tactile manipulation data from OpenLoong-Community/visuo-tactile, processed by FTP-1 project.",
       "type": "gripper",
@@ -1289,13 +1397,14 @@ window.__SITE_DATA__ = {
         "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
         "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
       ],
-      "video": "sources/VisuoTactile_QINGLOONG/video.mp4",
-      "task": 3,
-      "trajectory": 447,
-      "frame": 723621,
+      "video": "sources/VisuoTactile_D_WHEEL/video.mp4",
+      "task": 23,
+      "trajectory": 3445,
+      "frame": 4870941,
       "contact": [
         "ycb24@mails.tsinghua.edu.cn"
       ],
+      "labels": [],
       "reference": [
         {
           "label": "Paper",
@@ -1334,7 +1443,7 @@ window.__SITE_DATA__ = {
       "metadataOrder": [
         {
           "label": "Name",
-          "value": "VisuoTactile_QINGLOONG"
+          "value": "VisuoTactile_D_WHEEL"
         },
         {
           "label": "Data Type",
@@ -1346,99 +1455,15 @@ window.__SITE_DATA__ = {
         },
         {
           "label": "Task",
-          "value": "3"
+          "value": "23"
         },
         {
           "label": "Trajectory",
-          "value": "447"
+          "value": "3445"
         },
         {
           "label": "Frame",
-          "value": "723621"
-        },
-        {
-          "label": "Contact",
-          "value": "ycb24@mails.tsinghua.edu.cn"
-        }
-      ]
-    },
-    {
-      "id": "ViTaMIn",
-      "name": "ViTaMIn",
-      "directory": "ViTaMIn",
-      "version": "1.0.0",
-      "description": "Open-Sourced tactile manipulation data from ViTaMIn paper, processed by FTP-1 project.",
-      "type": "gripper",
-      "urls": [
-        "https://www.modelscope.cn/datasets/Eureka1064/FTP-1-Dataset",
-        "https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset"
-      ],
-      "video": "sources/ViTaMIn/video.mp4",
-      "task": 6,
-      "trajectory": 747,
-      "frame": 361339,
-      "contact": [
-        "ycb24@mails.tsinghua.edu.cn"
-      ],
-      "reference": [
-        {
-          "label": "Paper",
-          "value": "ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface"
-        },
-        {
-          "label": "Website",
-          "value": "https://chuanyune.github.io/ViTaMIn_page/"
-        },
-        {
-          "label": "Authors",
-          "value": "Fangchen Liu, Chuanyu Li, Yihua Qin, Jing Xu, Pieter Abbeel, Rui Chen."
-        }
-      ],
-      "codeTrigger": "FTP_1_Source",
-      "sensors": {
-        "image": [
-          "ViTaMIn"
-        ],
-        "array": [],
-        "state": []
-      },
-      "sensorKinds": [
-        "image"
-      ],
-      "sensorNames": [
-        "ViTaMIn"
-      ],
-      "sensorDetails": [
-        {
-          "name": "ViTaMIn",
-          "kind": "image",
-          "image": "sources/00_sensors/ViTaMIn.png"
-        }
-      ],
-      "metadataOrder": [
-        {
-          "label": "Name",
-          "value": "ViTaMIn"
-        },
-        {
-          "label": "Data Type",
-          "value": "gripper"
-        },
-        {
-          "label": "Sensor Image",
-          "value": "ViTaMIn"
-        },
-        {
-          "label": "Task",
-          "value": "6"
-        },
-        {
-          "label": "Trajectory",
-          "value": "747"
-        },
-        {
-          "label": "Frame",
-          "value": "361339"
+          "value": "4870941"
         },
         {
           "label": "Contact",
@@ -1449,20 +1474,44 @@ window.__SITE_DATA__ = {
   ],
   "sensors": [
     {
-      "name": "FreeTacMan",
-      "file": "sources/00_sensors/FreeTacMan.png"
+      "name": "FrankaTorque",
+      "file": "sources/00_sensors/FrankaTorque.png"
     },
     {
       "name": "uSkin",
       "file": "sources/00_sensors/uSkin.png"
     },
     {
-      "name": "FlexivGripperTorque",
-      "file": "sources/00_sensors/FlexivGripperTorque.png"
+      "name": "InspireHand",
+      "file": "sources/00_sensors/InspireHand.png"
+    },
+    {
+      "name": "FreeTacMan",
+      "file": "sources/00_sensors/FreeTacMan.png"
+    },
+    {
+      "name": "ATIAxia80M20",
+      "file": "sources/00_sensors/ATIAxia80M20.png"
+    },
+    {
+      "name": "ViTaMIn",
+      "file": "sources/00_sensors/ViTaMIn.png"
+    },
+    {
+      "name": "MCTac",
+      "file": "sources/00_sensors/MCTac.png"
     },
     {
       "name": "exUMI",
       "file": "sources/00_sensors/exUMI.png"
+    },
+    {
+      "name": "FlexivGripperTorque",
+      "file": "sources/00_sensors/FlexivGripperTorque.png"
+    },
+    {
+      "name": "SharpaWave",
+      "file": "sources/00_sensors/SharpaWave.png"
     },
     {
       "name": "GelSightMini",
@@ -1471,33 +1520,13 @@ window.__SITE_DATA__ = {
     {
       "name": "ViTaiGF",
       "file": "sources/00_sensors/ViTaiGF.png"
-    },
-    {
-      "name": "FrankaTorque",
-      "file": "sources/00_sensors/FrankaTorque.png"
-    },
-    {
-      "name": "ViTaMIn",
-      "file": "sources/00_sensors/ViTaMIn.png"
-    },
-    {
-      "name": "ATIAxia80M20",
-      "file": "sources/00_sensors/ATIAxia80M20.png"
-    },
-    {
-      "name": "SharpaWave",
-      "file": "sources/00_sensors/SharpaWave.png"
-    },
-    {
-      "name": "MCTac",
-      "file": "sources/00_sensors/MCTac.png"
-    },
-    {
-      "name": "InspireHand",
-      "file": "sources/00_sensors/InspireHand.png"
     }
   ],
   "institutions": [
+    {
+      "name": "THU",
+      "file": "sources/00_institutions/THU.png"
+    },
     {
       "name": "SJTU",
       "file": "sources/00_institutions/SJTU.png"
@@ -1505,34 +1534,6 @@ window.__SITE_DATA__ = {
     {
       "name": "Sharpa",
       "file": "sources/00_institutions/Sharpa.png"
-    },
-    {
-      "name": "THU",
-      "file": "sources/00_institutions/THU.png"
-    }
-  ],
-  "institutionRows": [
-    {
-      "items": [
-        {
-          "name": "SJTU",
-          "file": "sources/00_institutions/SJTU.png"
-        },
-        {
-          "name": "Sharpa",
-          "file": "sources/00_institutions/Sharpa.png"
-        },
-        {
-          "name": "THU",
-          "file": "sources/00_institutions/THU.png"
-        },
-        {
-          "name": "SJTU",
-          "file": "sources/00_institutions/SJTU.png"
-        }
-      ],
-      "direction": "left",
-      "duration": 16
     }
   ],
   "keeperContacts": [

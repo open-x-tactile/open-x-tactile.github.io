@@ -2,6 +2,11 @@ const PAGE_SIZE = 12;
 const STATS_COLORS = ["#22364d", "#536c88", "#8da3bb", "#d4deea", "#c39d7a"];
 const STAT_KEYS = ["overview", "sensors", "datasets", "charts"];
 const STATS_POSITIONS = ["left", "center-left", "center-right", "right"];
+const FILTER_LABELS = [
+  { key: "umi", label: "umi", mode: "include" },
+  { key: "ego", label: "ego", mode: "include" },
+  { key: "with-supp", label: "exclude-supp", mode: "exclude" },
+];
 
 const state = {
   data: null,
@@ -12,6 +17,7 @@ const state = {
     dataType: "",
     sensorKind: "",
     sensorName: "",
+    labels: [],
   },
 };
 
@@ -153,6 +159,22 @@ function matchesSensor(dataset, sensorName) {
   return dataset.sensorNames.some((name) => normalizeText(name).includes(normalizeText(sensorName)));
 }
 
+function matchesLabels(dataset, labels) {
+  if (!labels.length) return true;
+
+  const includeLabels = FILTER_LABELS.filter(
+    (item) => labels.includes(item.key) && item.mode === "include"
+  ).map((item) => item.key);
+  const excludeLabels = FILTER_LABELS.filter(
+    (item) => labels.includes(item.key) && item.mode === "exclude"
+  ).map((item) => item.key);
+
+  const matchesIncluded = includeLabels.every((label) => dataset.labels.includes(label));
+  const matchesExcluded = excludeLabels.every((label) => !dataset.labels.includes(label));
+
+  return matchesIncluded && matchesExcluded;
+}
+
 function getFilteredDatasets() {
   return state.data.datasets.filter((dataset) => {
     const matchesDatasetName =
@@ -161,7 +183,39 @@ function getFilteredDatasets() {
     const matchesType = !state.filters.dataType || dataset.type === state.filters.dataType;
     const matchesKind =
       !state.filters.sensorKind || dataset.sensorKinds.includes(state.filters.sensorKind);
-    return matchesDatasetName && matchesType && matchesKind && matchesSensor(dataset, state.filters.sensorName);
+    return (
+      matchesDatasetName &&
+      matchesType &&
+      matchesKind &&
+      matchesSensor(dataset, state.filters.sensorName) &&
+      matchesLabels(dataset, state.filters.labels)
+    );
+  });
+}
+
+function renderLabelFilterChips() {
+  const target = document.getElementById("filter-label-tags");
+  if (!target) return;
+
+  target.innerHTML = "";
+
+  FILTER_LABELS.forEach((item) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "filter-chip";
+    button.textContent = item.label;
+    button.setAttribute("aria-pressed", state.filters.labels.includes(item.key) ? "true" : "false");
+    button.classList.toggle("is-active", state.filters.labels.includes(item.key));
+    button.addEventListener("click", () => {
+      const next = state.filters.labels.includes(item.key)
+        ? state.filters.labels.filter((label) => label !== item.key)
+        : [...state.filters.labels, item.key];
+      state.filters.labels = next;
+      state.currentPage = 1;
+      renderLabelFilterChips();
+      renderPreview();
+    });
+    target.appendChild(button);
   });
 }
 
@@ -424,6 +478,8 @@ function populateFilters() {
     option.value = sensor;
     contributeSuggestions.appendChild(option);
   });
+
+  renderLabelFilterChips();
 }
 
 function renderPreview() {
@@ -463,6 +519,7 @@ function renderPreview() {
       `${formatNumber(dataset.task)} tasks`,
       `${formatNumber(dataset.trajectory)} trajs`,
       ...dataset.sensorKinds.map((kind) => `${kind} sensor`),
+      ...dataset.labels,
     ];
 
     button.innerHTML = `
@@ -717,7 +774,7 @@ function openDatasetModal(datasetId) {
     <p class="eyebrow">Dataset Preview</p>
     <h3>${dataset.name}</h3>
     <div class="tag-row" style="margin:14px 0 24px">
-      ${[dataset.type, ...dataset.sensorKinds].map((tag) => `<span class="tag">${tag}</span>`).join("")}
+      ${[dataset.type, ...dataset.sensorKinds, ...dataset.labels].map((tag) => `<span class="tag">${tag}</span>`).join("")}
     </div>
     <div class="dataset-modal-layout">
       <div class="detail-stack">

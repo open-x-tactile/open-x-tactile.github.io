@@ -10,6 +10,7 @@
     "sensor_image": [],
     "sensor_array": ["uSkin"],
     "sensor_state": ["ATIAxia80M20"],
+    "label": [],
     "task": 56,
     "trajectory": 896,
     "frame": 350237,

@@ -13,6 +13,7 @@
     "task": 6,
     "trajectory": 747,
     "frame": 361339,
+    "label": ["umi"],
     "contact": ["ycb24@mails.tsinghua.edu.cn"],
     "reference": {
         "paper": "ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface",

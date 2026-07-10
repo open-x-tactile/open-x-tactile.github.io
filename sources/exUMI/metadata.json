@@ -10,6 +10,7 @@
     "sensor_image": ["exUMI"],
     "sensor_array": [],
     "sensor_state": [],
+    "label": ["umi"],
     "task": 8,
     "trajectory": 1660,
     "frame": 716057,

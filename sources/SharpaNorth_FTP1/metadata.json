@@ -10,6 +10,7 @@
     "sensor_image": ["SharpaWave"],
     "sensor_array": [],
     "sensor_state": [],
+    "label": ["ego"],
     "task": 12,
     "trajectory": 9328,
     "frame": 7902778,
