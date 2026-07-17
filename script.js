@@ -668,36 +668,12 @@ function renderContributeModalCopy() {
 
   target.innerHTML = `
     <p>
-      Please follow the format defined in the
-      <a href="${paper.url}" target="_blank" rel="noreferrer">${paper.label}</a>
-      to organize the data you submit. The tactile labels should follow the definitions of
-      <strong>Tactile Function Area</strong> and
-      <strong>Morphology-Aware Tactile Token Space (MTTS)</strong> in the paper, and the action labels
-      should follow the definition of <strong>Unified Action Space (UAS)</strong>. Please use
-      <code>zarr</code> format to store the dataset. For the required data keys, field definitions, and
-      processing details, please refer to the
-      <a href="${tutorial.url}" target="_blank" rel="noreferrer">${tutorial.label}</a>.
-      Please make sure your data processing format is correct, which is very important for improving the
-      data format definition and overall quality of the OXT project.
-    </p>
-    <p>
-      To contribute your tactile manipulation data to open-x-tactile, please provide
-      <code>metadata.json</code>, <code>video.mp4</code>, and one sensor image per sensor named as
-      <code>{sensorName}.png</code>. <code>metadata.json</code> ${metadataItem?.description || ""}.
-      <code>video.mp4</code> ${videoItem?.description || ""}. <code>{sensorName}.png</code>
-      ${sensorItem?.description || ""}. We recommend that <code>video.mp4</code> uses a square
-      resolution. A detailed example could be downloaded
-      at <a href="${exampleArchive.url}" download>${exampleArchive.label}</a>. After that, please package
-      your dataset and upload it to ${uploadLinksText}. An upload example is available at
-      <a href="${uploadExampleUrl}" target="_blank" rel="noreferrer">${uploadExampleUrl}</a>.
-    </p>
-    <p>
       To keep sensor naming as consistent as possible, please first check below whether your sensor already
       exists in the <strong>current datasets</strong>. If it does, we recommend using the
       <strong>same sensor name</strong>.
     </p>
     <p>
-      After you complete the preparation above, please contact open-x-tactile data collection team:
+      To contribute your dataset to open-x-tactile, please contact open-x-tactile data collection team and we will invite you to the dataset WeChat / Slack channel:
       ${contactsText} (only one person contact needed, if not reply than please contact another).
     </p>
   `;

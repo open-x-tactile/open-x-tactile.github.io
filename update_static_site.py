@@ -35,6 +35,12 @@ def unique_sorted(items: list[str]) -> list[str]:
     return sorted({item for item in items if item}, key=lambda value: value.lower())
 
 
+def normalize_labels(labels: list[str] | None) -> list[str]:
+    if not isinstance(labels, list):
+        return []
+    return [label for label in unique_sorted([str(label).strip() for label in labels]) if label]
+
+
 def build_marquee_rows(
     items: list[str],
     row_count: int = 4,
@@ -177,6 +183,7 @@ def build_dataset(dataset_dir: Path) -> dict:
         "trajectory": int(meta.get("trajectory", 0)),
         "frame": int(meta.get("frame", 0)),
         "contact": meta.get("contact", []) if isinstance(meta.get("contact", []), list) else [],
+        "labels": normalize_labels(meta.get("label")),
         "reference": build_reference(meta.get("reference")),
         "codeTrigger": meta.get("code_trigger", ""),
         "sensors": {
