@@ -1,0 +1,29 @@
+{
+  "name": "vt-muse",
+  "url": [
+    "https://huggingface.co/datasets/ACondaway/vt-muse_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Real-world visuotactile robot manipulation trajectories collected for VT-MUSE. The release contains four tasks recorded with a fixed third-person RGB camera and two GelSight Mini tactile sensors mounted on a parallel gripper. It includes the 200 trajectories used in the final experiments and 451 additional valid real-world trajectories, with an episode-level split manifest.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [
+    "GelSightMini"
+  ],
+  "sensor_state": [],
+  "label": [],
+  "task": 4,
+  "trajectory": 651,
+  "frame": 192225,
+  "contact": [
+    "acondaway@sjtu.edu.cn"
+  ],
+  "reference": {
+    "paper": "VT-MUSE: Multimodal Unified Sequential Visuotactile Representation Learning for Manipulation",
+    "website": "https://github.com/VT-SERIES/VT-MUSE",
+    "authors": "Qiaochu Yang, Congsheng Xu, Fangyuan Shi, Yiming Wang"
+  },
+  "code_trigger": ""
+}

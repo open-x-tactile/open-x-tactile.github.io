@@ -1,0 +1,31 @@
+{
+  "name": "Bench2Dex_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/Bench2Dex/Bench2Dex_OXT"
+  ],
+  "version": "1.0.1",
+  "description": "Simulated bimanual dexterous manipulation with synchronized RGB, native joint states and synthetic raycast tactile maps across 26 tasks and 12 robot-hand configurations. The 2,600 episodes comprise 1,300 motion trajectories, each with two scene appearance variants. All episodes are retained, including 182 all-zero tactile episodes and 734 episodes with a false source success flag; these flags are not re-evaluated. Tactile values describe simulated contact/proximity, not measured force or physical sensor recordings. Paired appearance variants must remain in the same dataset split.",
+  "type": "dexhand",
+  "sensor_image": [
+    "Bench2DexSimTacMap"
+  ],
+  "sensor_array": [
+    "Bench2DexSimTacMap"
+  ],
+  "sensor_state": [],
+  "task": 26,
+  "trajectory": 2600,
+  "frame": 1806882,
+  "label": [
+    "with-supp"
+  ],
+  "contact": [
+    "13735215015@163.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Bench2Dex; release contact: Zhang Dongjie"
+  },
+  "code_trigger": ""
+}

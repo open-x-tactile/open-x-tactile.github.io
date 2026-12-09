@@ -1,0 +1,30 @@
+{
+    "name": "TacDexterUCL_OXT",
+    "url": [
+        "https://huggingface.co/datasets/RDLwicked/TacDexterUCL_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Real-world teleoperated dexterous manipulation from the Department of Computer Science, University College London: a left Robotera XHand1 on a handheld (UMI-style) rig, 6 tasks (stack cubes, cans into a box, pour with a watering can, plug insertion, mustard to a plate, orange to a bowl), 266 trajectories, 100955 frames at 30 FPS. Wrist RGB (RealSense D405), 12 measured hand joints, 10x12 tactile arrays on all five fingertips (normal force), and wrist pose from a Pico VR controller relative to the fixed headset.",
+    "type": "dexhand",
+    "sensor_image": [],
+    "sensor_array": [
+        "xhand1"
+    ],
+    "sensor_state": [],
+    "label": [
+        "umi"
+    ],
+    "task": 6,
+    "trajectory": 266,
+    "frame": 100955,
+    "contact": [
+        "alex.li@ucl.ac.uk",
+        "yiqin.li.26@ucl.ac.uk"
+    ],
+    "reference": {
+        "paper": "",
+        "website": "",
+        "authors": "Zhibin Li, Yiqin Li, Milo Carroll"
+    },
+    "code_trigger": ""
+}

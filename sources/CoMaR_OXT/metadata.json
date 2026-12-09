@@ -1,0 +1,29 @@
+{
+    "name": "CoMaR_OXT",
+    "url": [
+        "https://huggingface.co/datasets/Owlsnet/CoMaR_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Bimanual human demonstrations recorded with the RevoHuman tactile data glove (BrainCo): 21 joint angles and 241 taxels per hand, head-mounted egocentric camera, two wrist cameras and optical-tracker head and wrist poses.",
+    "type": "human",
+    "sensor_image": [],
+    "sensor_array": [
+        "RevoHuman"
+    ],
+    "sensor_state": [],
+    "label": [
+        "ego"
+    ],
+    "task": 6,
+    "trajectory": 7,
+    "frame": 6188,
+    "contact": [
+        "yuyang.cai@brainco.cn"
+    ],
+    "reference": {
+        "paper": "",
+        "website": "https://zuozuojia.github.io/RevoHuman/",
+        "authors": "Jia Zuo, Tianhao Gao, Junyi Chen, Jitong Li, Yuyang Cai."
+    },
+    "code_trigger": ""
+}

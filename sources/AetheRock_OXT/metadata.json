@@ -1,0 +1,29 @@
+{
+  "name": "AetheRock_OXT",
+  "url": [
+    "https://huggingface.co/datasets/lihong-cs/AetheRock_OXT"
+  ],
+  "version": "1.0.2",
+  "description": "A robotic manipulation dataset with synchronized wrist RGB, two tactile image channels, a standalone two-channel force array, end-effector poses, gripper states, and task instructions. Prepared in Zarr v2 for Open-X-Tactile. Force is a separate signal and is not classified as tactile state.",
+  "type": "gripper",
+  "sensor_image": [
+    "HandCapTactileCamera"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 11,
+  "trajectory": 3760,
+  "frame": 736625,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "hong_li@sjtu.edu.cn"
+  ],
+  "reference": {
+    "paper": "AetheRock: An Arm-Worn Robot Teaching System for Force-Guided Vision-Tactile Learning",
+    "website": "https://arxiv.org/abs/2606.09777",
+    "authors": "Hong Li, Yue Xu, Yihan Tang, Yankang Dong, Chenyuan Liu, Chenyang Yu, Xuyang Li, Siyuan Huang, Yujun Shen, Nan Xue, Yong-Lu Li"
+  },
+  "code_trigger": ""
+}

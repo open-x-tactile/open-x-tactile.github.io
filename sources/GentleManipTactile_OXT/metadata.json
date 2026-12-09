@@ -1,0 +1,27 @@
+{
+  "name": "GentleManipTactile_OXT",
+  "url": [
+    "https://huggingface.co/datasets/ikemurakei/GentleManipTactile_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Teleoperated single-object lifting on an XArm7 with a parallel-jaw gripper and two fingertip GelSight Mini vision-tactile sensors. 23 household/food/toy objects spanning rigid, packaged and highly deformable items (tofu, grape, skinned banana, sponge, bun, paper cup, ...). 15 Hz, world-fixed external RGB-D camera, human teleoperation. Collected for research on GENTLE manipulation of fragile and deformable objects, so grasps are deliberately light; tactile deformation is correspondingly subtle on rigid objects and strongest on compliant ones (sponge, bun, tofu).",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 23,
+  "trajectory": 192,
+  "frame": 38438,
+  "label": [],
+  "contact": [
+    "yifeid@kth.se"
+  ],
+  "reference": {
+    "paper": "StressLess: Cross-Category Deformable and Fragile Object Grasping from Stress-Aware Demonstrations at Scale (unpublished yet, will release soon, see website)",
+    "website": "https://stressless-grasp.github.io/",
+    "authors": "Yifei Dong, Kei Ikemura, Florian T. Pokorny"
+  },
+  "code_trigger": ""
+}

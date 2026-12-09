@@ -1,0 +1,30 @@
+{
+  "name": "DaimonInfinity_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/daimonrobotics/DaimonInfinity_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "To address the key bottleneck in fine manipulation data within the embodied intelligence field, Daimon has introduced the Daimon-Infinity dataset. The project will open-source over 10,000 hours of vision-tactile-language-action (VTLA) multimodal data to the entire industry. Its goal is to build a tactile-centric data ecosystem for embodied intelligence, thereby advancing breakthroughs and scalable development in robotic fine manipulation capabilities. We believe that large-scale, high-quality tactile data will become a critical driving force for the next generation of embodied intelligent systems.",
+  "type": "gripper",
+  "sensor_image": [
+    "dm-tac-x"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 556,
+  "trajectory": 230720,
+  "frame": 109251796,
+  "label": [
+    "umi",
+    "with-supp"
+  ],
+  "contact": [
+    "daimon-infinity@dmrobot.com"
+  ],
+  "reference": {
+    "paper": "TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation (arXiv:2610.20320, 2026)",
+    "website": "https://daimon-robotics.github.io/tacclaw-infinity-page/",
+    "authors": "Zhu, Fucai; Zhang, Xidong; Zhang, Yichi; Wang, Yipan; Wang, Fubo; Wu, Zibin; Li, Kaiqi; Jiao, Jianhao; Lu, Shihan; Hu, Di; Xu, Mengdi; Zhu, Siyu; Long, Xiaoxiao; Yao, Yao; Cao, Xun; Xu, Zhuo; Hashimoto, Koichi; Chen, Qifeng; Li, Zhe; Yang, Jianfei; Lu, Haofei; Kragic, Danica; Yan, Shuicheng; Duan, Jianghua; Wang, Michael Yu; Yuan, Weihao"
+  },
+  "code_trigger": ""
+}

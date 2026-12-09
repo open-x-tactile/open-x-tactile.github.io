@@ -1,0 +1,31 @@
+{
+  "name": "DexJoCo2_OXT",
+  "url": [
+    "https://huggingface.co/datasets/DexJoCo/DexJoCo2_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Isaac Sim Panda/Sharpa manipulation with 200 human-teleoperated demonstrations and 2,000 synthetic extensions across 10 tasks. Each task contains 20 human demonstrations followed by 200 synthetic episodes. RGB, tactile indentation and contact wrench are simulated.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "SharpaWaveTacMapSim"
+  ],
+  "sensor_state": [
+    "SharpaWavePhysXContactSim"
+  ],
+  "task": 10,
+  "trajectory": 2200,
+  "frame": 1154612,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "wangxiangyu2025@ia.ac.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://dexjoco.github.io/",
+    "authors": "Xiangyu Wang, He Lin, Boyuan Zheng, Lue Fan, Zhaoxiang Zhang"
+  },
+  "code_trigger": ""
+}

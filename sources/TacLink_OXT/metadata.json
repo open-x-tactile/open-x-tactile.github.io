@@ -1,0 +1,25 @@
+{
+  "name": "Taclink_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/WeijieKe/Taclink_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Open-X-Tactile bimanual manipulation data collected with TacLink matrix tactile sensors. The dataset contains three Zarr tasks: feed_bread (151 trajectories, 166163 frames), fruit_transfer (150 trajectories, 108960 frames), and wipe_white_board (100 trajectories, 52753 frames). Each Zarr uses a Zarr v2 data/meta layout. The data group contains ego and wrist RGB streams, camera and frame timestamps, left/right arm and hand joints, left/right TacLink tactile four-piece streams (data, area, sensor, type), and sub-task instructions; meta/episode_ends stores episode boundaries. RGB arrays have shape [T, 224, 224, 3] and tactile matrix arrays have shape [T, 2, 16, 16].",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": ["TacLink"],
+  "task": 3,
+  "trajectory": 401,
+  "frame": 327876,
+  "label": [
+    "with-supp"
+  ],
+  "contact": ["243352396@st.usst.edu.cn"],
+  "reference": {
+    "paper": "FlowGate: Time-Conditioned Visuo–Tactile Flow Matching for Contact-Rich Bimanual Manipulation",
+    "website": "https://www.modelscope.cn/datasets/WeijieKe/Taclink_OXT",
+    "authors": "Weijie Ke, Mingzhe Li, Haofeng Yu, Bingshan Hu "
+  },
+  "code_trigger": ""
+}

@@ -1,0 +1,27 @@
+{
+    "name": "Deeptouch_OXT",
+    "url": [
+        "https://www.modelscope.cn/datasets/Deeptouch_lab/Deeptouch_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Bimanual peg-in-hole manipulation with vision-based Xense tactile sensing, following the ManipulationNet Peg-in-Hole benchmark. 16 tasks over 5 peg shapes and 4 clearance levels (3 mm to 0.02 mm), 99 teleoperated episodes each, with front and wrist RGB views, two 224x224 tactile pad images, 7-DoF joint angles, end-effector pose and gripper state.",
+    "type": "gripper",
+    "sensor_image": [
+        "XenseG1-ws"
+    ],
+    "sensor_array": [],
+    "sensor_state": [],
+    "task": 16,
+    "trajectory": 1584,
+    "frame": 209318,
+    "label": [],
+    "contact": [
+        "ruanminchi@bupt.edu.cn"
+    ],
+    "reference": {
+        "paper": "",
+        "website": "",
+        "authors": "Minchi Ruan, Liangqing Zhou, Hang Zhou, Shengming Xu, Bin Fang."
+    },
+    "code_trigger": ""
+}

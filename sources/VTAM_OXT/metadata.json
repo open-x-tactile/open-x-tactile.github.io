@@ -1,0 +1,27 @@
+{
+    "name": "VTAM_OXT",
+    "url": [
+        "https://huggingface.co/datasets/JensenYuan/VTAM_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Real-world xArm6 + xArm Gripper visuo-tactile manipulation data with a GelSight Mini on one jaw: chip pick-and-place, cucumber peeling, and whiteboard wiping.",
+    "type": "gripper",
+    "sensor_image": [
+        "GelSightMini"
+    ],
+    "sensor_array": [],
+    "sensor_state": [],
+    "task": 3,
+    "trajectory": 267,
+    "frame": 65399,
+    "label": [],
+    "contact": [
+        "haorany7@illinois.edu"
+    ],
+    "reference": {
+        "paper": "VTAM: Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining",
+        "website": "https://plan-lab.github.io/projects/vtam/",
+        "authors": "Haoran Yuan, Weigang Yi, Zhenyu Zhang, Wendi Chen, Yuchen Mo, Jiashi Yin, Xinzhuo Li, Yue Luo, Jialin Li, Xiangyu Zeng, Chuan Wen, Cewu Lu, Katherine Driggs-Campbell, Ismini Lourentzou."
+    },
+    "code_trigger": ""
+}

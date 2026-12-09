@@ -1,0 +1,29 @@
+{
+  "name": "FTP1_SharpaNorth_OXT",
+  "url": [
+    "https://huggingface.co/datasets/oxt-placeholder/FTP1_SharpaNorth_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Open-Sourced tactile manipulation data with Sharpa North Robot from FTP-1 paper, processed by FTP-1 project. The OXT release URL is a placeholder. The original data are available at https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset/tree/main/sharpa.",
+  "type": "dexhand",
+  "sensor_image": [
+    "SharpaWave"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "label": [
+    "ego"
+  ],
+  "task": 12,
+  "trajectory": 9328,
+  "frame": 7902778,
+  "contact": [
+    "ycb24@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "FTP-1: A Generalist Foundation Tactile Policy Across Tactile Sensors for Contact-Rich Manipulation",
+    "website": "https://ftp1-policy.github.io/",
+    "authors": "Chengbo Yuan, Zicheng Zhang, Mingjie Zhou, Wendi Chen, Yi Wang, Dantong Niu, Shuo Wang, Hui Zhang, Wenkang Zhang, Yingdong Hu, Yuanqing Gong, Wanli Xing, Chuan Wen, Cewu Lu, Yang Gao."
+  },
+  "code_trigger": ""
+}

@@ -1,0 +1,27 @@
+{
+  "name": "TacDyn_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/enyi123/TacDyn_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Real-robot demonstration data collected for TacDyn-WAM: Learning Implicit Tactile Dynamics in a Heterogeneous Visuo-Tactile World Action Model, contributed by the Institute for AI Industry Research (AIR), Tsinghua University, and The Hong Kong University of Science and Technology (Guangzhou). The dataset contains 293 leader-follower teleoperated demonstrations across five tasks: whiteboard wiping, cup-lid unscrewing, cup stacking, plug insertion and plug removal. A single Franka arm uses a parallel gripper equipped with two Xense Photon tactile sensors, with third-person and wrist RGB cameras. Data are recorded at 15 Hz and exported in FTP-1-compatible Zarr format. Standard tactile fields contain Difference (tac_diff) images, and corresponding Rectify RGB tactile images are retained in extras/tactile_rgb. Joint fields contain measured arm angles and full gripper opening width in meters.",
+  "type": "gripper",
+  "sensor_image": [
+    "XensePhoton"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 5,
+  "trajectory": 293,
+  "frame": 59734,
+  "label": [],
+  "contact": [
+    "enenerwey@gmail.com"
+  ],
+  "reference": {
+    "paper": "TacDyn-WAM: Learning Implicit Tactile Dynamics in a Heterogeneous Visuo-Tactile World Action Model (arXiv:2610.00638; https://arxiv.org/abs/2610.00638)",
+    "website": "https://enyi-bean.github.io/TacDyn-WAM-Page/",
+    "authors": "Enyi Wang, Mingxin Wang, Quan Shi, Hetian Guo, Hongyu Wang, Xi Wang, Bin Qian, Yupeng Zheng, Wenxuan Song, Houde Liu, Yong Xu, Cheng Chi, Wenchao Ding, Yilun Chen, Yan Wang."
+  },
+  "code_trigger": ""
+}

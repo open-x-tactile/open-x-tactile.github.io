@@ -1,0 +1,29 @@
+{
+  "name": "TouchScale_OXT",
+  "url": [
+    "https://huggingface.co/datasets/2077AIDataFoundation/TouchScale_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Egocentric human visual-tactile manipulation data from TouchScale (100 h release): head RGB + two wrist RGB cameras, bimanual 880-taxel tactile gloves (normal + shear), head-camera poses estimated with ViPE (RGB-D), and wrist poses and MANO hand joints estimated from the head camera with WiLoR (gaps up to 2 s interpolated; episodes cut at longer gaps). Processed for Open-X-Tactile in the FTP-1 format.",
+  "type": "human",
+  "sensor_image": [],
+  "sensor_array": [
+    "TachinTechEIG012"
+  ],
+  "sensor_state": [],
+  "task": 920,
+  "trajectory": 15488,
+  "frame": 3521366,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "bliu277@wisc.edu"
+  ],
+  "reference": {
+    "paper": "TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning",
+    "website": "https://touch-scale.github.io/",
+    "authors": "Dayou Li, Hao Wang, Qianqian Yang, Zihao Zhu, Haoquan Fang, Ziyao Zeng, Yan Han, Zihan Wang, Yan Wang, Baoru Huang, Dilin Wang, Kenji Shimada, Yiyue Luo, Manling Li, Teresa Lv, Mustafa Mukadam, Rakesh Ranjan, Ruohan Zhang, Qi He, Changliu Liu, Xu Chen, Marco Pavone, Bangya Liu, Jiachen Li, Masayoshi Tomizuka, Zhiwen Fan."
+  },
+  "code_trigger": ""
+}

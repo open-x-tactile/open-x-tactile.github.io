@@ -1,0 +1,27 @@
+{
+  "name": "PAM_OXT",
+  "url": [
+    "https://huggingface.co/datasets/cloudfan/PAM_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "PAM19 is a real-world Franka Panda tactile manipulation dataset containing 1,904 trajectories across 19 tasks, recorded with two RGB cameras and bilateral Xense vision-based tactile sensors. Demonstrations were collected in joint space and converted to FTP-1-compatible Zarr format.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 19,
+  "trajectory": 1904,
+  "frame": 2061059,
+  "label": [],
+  "contact": [
+    "e1373933@u.nus.edu"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Yunfan Lou (PAMData, PKU); Xuan Han (Peking University); Boxian Yao (Peking University); Yifan Yang (PKU); Zinuo Jin (PKU); Tianlin Li (PKU); Zhibo Pang (PKU)"
+  },
+  "code_trigger": ""
+}

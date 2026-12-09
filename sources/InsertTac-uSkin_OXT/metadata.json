@@ -1,0 +1,27 @@
+{
+  "name": "InsertTac-uSkin_OXT",
+  "url": [
+    "https://huggingface.co/datasets/yg19930918/InsertTac-uSkin_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "FR3 single-left-arm teleoperation data with dual uSkin tactile sensors: pick up the test tube and insert it into the test tube rack. Timestamps are synthesized (resampled/aligned to a constant 30 Hz per episode, each episode starting at 0), not recorded from source. Tactile values are per-episode baseline-subtracted (minus the mean of each episode's first ~5 no-contact frames), signed integers -- NOT raw uSkin values. No associated publication as of 2026-09.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "uSkin"
+  ],
+  "task": 1,
+  "trajectory": 200,
+  "frame": 112854,
+  "label": [],
+  "contact": [
+    "yg19930918@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

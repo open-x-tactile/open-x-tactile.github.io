@@ -1,0 +1,27 @@
+{
+  "name": "TactileMimic_OXT",
+  "url": [
+    "https://huggingface.co/datasets/b1o1o1m/TactileMimic_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Teleoperated pick-up manipulation on a ROBOTIS OMY-F3M arm with a parallel gripper, recorded with a wrist-mounted RealSense D405 RGB camera and two GelSight Mini visuo-tactile sensors on the fingertips; 26 everyday and YCB objects, processed to the FTP-1 format.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 26,
+  "trajectory": 365,
+  "frame": 145419,
+  "label": [],
+  "contact": [
+    "haebeom.jung@snu.ac.kr"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Haebeom Jung, Hyunjoon Lee, Hyedo Kim, Jinmo Kim, and Jaesik Park"
+  },
+  "code_trigger": ""
+}

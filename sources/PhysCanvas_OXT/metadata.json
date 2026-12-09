@@ -1,0 +1,30 @@
+{
+  "name": "PhysCanvas",
+  "url": [
+    "https://www.modelscope.cn/datasets/ArteMe/PhysCanvas_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "This dataset was collected through policy rollouts for World Model training and includes both successful and failed operations. VLM may classify episodes as failures due to incomplete tasks or deviations from task goals, leading to misjudgments of data quality. Balanced original-acquisition dual-arm tactile manipulation dataset from CASIA: 250 episodes each of bottle-cap, test-tube, block-sorting and Rubik-cube tasks. G1-WS Difference images and XYZ displacement stored as three matrix groups per arm, each (T, 2, 35, 20) in C row-major order, in mm (unit confirmed by the contributor; values unchanged), aligned with RGB and measured robot states.",
+  "type": "gripper",
+  "sensor_image": [
+    "G1-WS"
+  ],
+  "sensor_array": [
+    "G1-WS"
+  ],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 1000,
+  "frame": 272895,
+  "label": [],
+  "contact": [
+    "zhengyupeng2022@ia.ac.cn",
+    "xingzebin2024@ia.ac.cn"
+  ],
+  "reference": {
+    "paper": "Physical Canvas: A Vision Tactile World Model For Robot Policy Evaluation And Learning",
+    "website": "https://github.com/ZebinX/PhysCanvas_HomePage",
+    "authors": "Yupeng Zheng, Zebin Xing, Yichen Zhang, Zhongpu Xia, Qichao Zhang"
+  },
+  "code_trigger": ""
+}

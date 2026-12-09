@@ -1,0 +1,35 @@
+{
+  "name": "RevoTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/BrainCoTech/RevoTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Twenty-two simulated dexterous manipulation reference episodes from RevoBench, one per task, sampled at 60 Hz. Four scene cameras, ten optical fingertip views, indentation depth, marker displacement, contact wrenches and 451 normalized MT pressure channels per hand. Across the 22 episodes, 32,359 frames have positive indentation and 11,617 have positive MT pressure. Eleven episodes have zero MT pressure throughout.",
+  "type": "dexhand",
+  "sensor_image": [
+    "RevoBenchSimTaxim"
+  ],
+  "sensor_array": [
+    "RevoBenchSimDepth"
+  ],
+  "sensor_state": [
+    "RevoBenchSimHydroShear",
+    "RevoBenchSimPhysXContactWrench",
+    "RevoBenchSimMT451Pressure"
+  ],
+  "task": 22,
+  "trajectory": 22,
+  "frame": 68402,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "davidxulixin@gmail.com"
+  ],
+  "reference": {
+    "paper": "RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation",
+    "website": "https://braincotech.github.io/RevoSim-web/",
+    "authors": "Ke Zhang, Lixin Xu, Ziyi Wang, Xiyue Dong, Jie Tan, Lianghu Shao, Xianpeng Wang, Chuanyu Li, Renjing Xu."
+  },
+  "code_trigger": ""
+}

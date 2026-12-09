@@ -448,7 +448,7 @@ function populateFilters() {
   const suggestions = document.getElementById("sensor-suggestions");
   const contributeSuggestions = document.getElementById("contribute-sensor-suggestions");
 
-  const dataTypes = ["gripper", "dexhand", "human"];
+  const dataTypes = Object.keys(state.data.statistics.dataTypeCounts);
   const sensorKinds = ["image", "array", "state"];
 
   dataTypes.forEach((type) => {

@@ -1,0 +1,27 @@
+{
+  "name": "OpenTAC_tactip_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/SiyuanYe/OpenTAC_tactip_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "OpenTAC_tactip_OXT is a visual-tactile manipulation dataset collected by HI Robot Lab, South China University of Technology.",
+  "type": "gripper",
+  "sensor_image": [
+    "tactip"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 6,
+  "trajectory": 601,
+  "frame": 219243,
+  "label": [],
+  "contact": [
+    "luzhenyu@scut.edu.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Siyuan Ye, Bin Chen, Xiaolai Chen, Jiazheng Tan, Zhenyu Lu"
+  },
+  "code_trigger": ""
+}

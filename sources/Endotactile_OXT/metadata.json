@@ -1,0 +1,36 @@
+{
+  "name": "Endotactile_OXT",
+  "url": [
+    "https://huggingface.co/datasets/kitRPAI/Endotactile_OXT"
+  ],
+  "version": "1.0.2",
+  "description": "Flexible robotic endoscope with an instrument gripper. Data include endoscopic RGB, six command-integrated actuator-state estimates, original motor commands, language instructions and two scalar normal-force channels in kgf. The force sensors are mounted on the feed-roller supports. The source EM poses were uninitialized. Four semantic task families are distributed in 14 episode-boundary Zarr ZIPs. Dataset license: CC BY-NC 4.0.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "XJC620F"
+  ],
+  "task": 14,
+  "trajectory": 250,
+  "frame": 98402,
+  "label": [
+    "with-supp"
+  ],
+  "contact": [
+    "chikitng@link.cuhk.edu.hk",
+    "liushuchangniki@gmail.com",
+    "lvdiyi888@gmail.com",
+    "1155233323@link.cuhk.edu.hk",
+    "chimboboforresearch@gmail.com",
+    "1155211489@link.cuhk.edu.hk",
+    "jwlai@ee.cuhk.edu.hk",
+    "hlren@ee.cuhk.edu.hk"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Chi Kit Ng, Xizi Wang, Siu Hing Lui, Shuchang Liu, Hongliang Ren"
+  },
+  "code_trigger": ""
+}

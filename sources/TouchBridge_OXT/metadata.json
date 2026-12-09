@@ -1,0 +1,29 @@
+{
+  "name": "TouchBridge_OXT",
+  "url": [
+    "https://huggingface.co/datasets/GuZhang/TouchBridge_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "TouchBridge v1 provides 535 exported trajectories in seven data groups covering four manipulation activities. Five groups originate from human demonstrations retargeted into Wuji robot joint coordinates and two from robot teleoperation. They include ego RGB, dexterous-hand state and PaXini fingertip tactile arrays. The teleoperated book-page group exports only the measured right index tactile array. Some fingertip channels in other groups remain zero throughout individual shards.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "PaXini"
+  ],
+  "sensor_state": [],
+  "task": 7,
+  "trajectory": 535,
+  "frame": 235196,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "zg24@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation (arXiv:2610.40349)",
+    "website": "https://touchbridge2026.github.io/",
+    "authors": "Haozhe Zhang, Gu Zhang, Zirui Zou, Yuzheng Chen, Jinlong Wu, Zixuan Hu, Jianke Zhang, Yucheng Hu, Zhecheng Yuan, Huazhe Xu"
+  },
+  "code_trigger": ""
+}

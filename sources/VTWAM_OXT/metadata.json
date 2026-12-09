@@ -1,0 +1,29 @@
+{
+  "name": "VTWAM_OXT",
+  "url": [
+    "https://huggingface.co/datasets/ShuaiTian/VTWAM_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "VT-WAM dataset in Open-X-Tactile Zarr format.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense"
+  ],
+  "sensor_array": [
+    "Xense"
+  ],
+  "sensor_state": [],
+  "task": 6,
+  "trajectory": 600,
+  "frame": 164434,
+  "label": [],
+  "contact": [
+    "tianshuai2023@ia.ac.cn"
+  ],
+  "reference": {
+    "paper": "VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation",
+    "website": "https://vt-wam.github.io/",
+    "authors": "Shuai Tian, Yupeng Zheng, Yuhang Zheng, Songen Gu, Yujie Zang, Yuxing Qin, Weize Li, Haoran Li, Wenchao Ding, Dongbin Zhao"
+  },
+  "code_trigger": ""
+}

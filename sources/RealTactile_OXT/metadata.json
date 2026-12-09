@@ -1,0 +1,27 @@
+{
+  "name": "RealTactile_OXT",
+  "url": [
+    "https://huggingface.co/datasets/realhandinc/RealTactile_OXT"
+  ],
+  "version": "0.2.64",
+  "description": "Robot teleoperation on the RealStudio P7/L6 platform across three tasks: barcode scanning, apple placement and strawberry placement. Three Intel RealSense D435i cameras recorded a fixed downward main view and two wrist views. The right hand manipulates the objects. Five row-major 12x6 raw tactile arrays are located on the right fingertip pads (MTTS areas 0-4). Hand feedback is retained in open-percent with confirmed FAAS slots [2,1,7,12,17,22]. Physical calibration remains unverified.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "RealHandL6"
+  ],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 300,
+  "frame": 211667,
+  "label": [],
+  "contact": [
+    "sherwin@realhand.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

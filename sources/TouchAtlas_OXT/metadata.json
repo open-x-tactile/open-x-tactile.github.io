@@ -1,0 +1,27 @@
+{
+  "name": "TouchAtlas_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/bl9cksheep/TouchAtlas_OXT"
+  ],
+  "version": "0.2.0",
+  "description": "A visual-tactile robot manipulation dataset. This public release contains 96 tasks and 17,347 complete episodes in 352 ZIP files, with up to 50 independent Zarr stores per ZIP. Failure and recovery task groups are packaged separately.",
+  "type": "gripper",
+  "sensor_image": [
+    "XenseG1WS"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 96,
+  "trajectory": 17347,
+  "frame": 11886425,
+  "label": [],
+  "contact": [
+    "moyang_liu@buaa.edu.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

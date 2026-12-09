@@ -1,0 +1,33 @@
+{
+  "name": "UniVLaT_OXT",
+  "url": [
+    "https://huggingface.co/datasets/landauros/UniVLaT_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Whole-body visuo-tactile demonstrations collected with a Unitree G1 humanoid without physical hands. Five manipulation tasks; 289 trajectories at 50 Hz.",
+  "type": "other",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "UniVLaT_vest_UNCONFIRMED",
+    "UniVLaT_left_arm_UNCONFIRMED",
+    "UniVLaT_right_arm_UNCONFIRMED"
+  ],
+  "label": [
+    "ego",
+    "with-supp"
+  ],
+  "task": 5,
+  "trajectory": 289,
+  "frame": 379397,
+  "contact": [
+    "l-cao20@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation",
+    "website": "https://ggkiller-air.github.io/Uni-VLaT/",
+    "authors": "Zihao Wang, Shutong Liu, Liu Cao, Ruoqu Chen, Mengdi Xu."
+  },
+  "code_trigger": "",
+  "license": "CC-BY-4.0"
+}

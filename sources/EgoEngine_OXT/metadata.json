@@ -1,0 +1,34 @@
+{
+  "name": "EgoEngine_OXT",
+  "url": [
+    "https://huggingface.co/datasets/Randle/EgoEngine_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "EgoEngine-generated egocentric dexterous-robot demonstrations for the Aria mustard-bottle task, with synchronized RGB, XHand1 joint state, wrist pose, three-axis fingertip tactile arrays, calculated fingertip force, and temperature.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "XHand1"
+  ],
+  "sensor_state": [
+    "XHand1"
+  ],
+  "task": 1,
+  "trajectory": 55,
+  "frame": 7247,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "yliu3735@gatech.edu",
+    "wshin49@gatech.edu",
+    "jqiu317@gatech.edu",
+    "czhang883@gatech.edu"
+  ],
+  "reference": {
+    "paper": "EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations",
+    "website": "https://egoengine.github.io/",
+    "authors": "Yangcen Liu, Woo Chul Shin, Jianuo Qiu, Chuye Zhang."
+  },
+  "code_trigger": ""
+}

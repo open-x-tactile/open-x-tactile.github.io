@@ -1,0 +1,29 @@
+{
+  "name": "EgoTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/wkzhang/EgoTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Minimal FTP-1/OXT export of the full EgoTac-SC dataset, containing egocentric RGB, camera and wrist poses, human hand state, and continuous AetherGloveV1 finger/palm matrices. Current aether_v1 poses are copied directly without an additional coordinate transform. The source Zarr files have no per-trajectory task text, so a documented generic instruction fallback is used.",
+  "type": "human",
+  "sensor_image": [],
+  "sensor_array": [
+    "AetherGloveV1"
+  ],
+  "sensor_state": [],
+  "task": 857,
+  "trajectory": 857,
+  "frame": 3896609,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "conquer.wkzhang@sjtu.edu.cn"
+  ],
+  "reference": {
+    "paper": "EgoTac: In-the-wild Tactile Prediction from Egocentric Vision",
+    "website": "https://egotac.github.io/",
+    "authors": "Wenkang Zhang, Chengbo Yuan, Zicheng Zhang, Zhengxue Cheng, Yang Gao"
+  },
+  "code_trigger": ""
+}

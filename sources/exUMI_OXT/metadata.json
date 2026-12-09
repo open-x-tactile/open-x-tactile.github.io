@@ -1,0 +1,29 @@
+{
+  "name": "exUMI_OXT",
+  "url": [
+    "https://huggingface.co/datasets/silicx/exUMI_OXT/"
+  ],
+  "version": "1.0.1",
+  "description": "Open-source exUMI demonstrations collected with a handheld UMI-style parallel gripper, synchronized GoPro vision, dual-fingertip image-based tactile sensing, 6-DoF end-effector pose, and gripper width. This OXT release contains seven manipulation tasks.",
+  "type": "gripper",
+  "sensor_image": [
+    "exUMI"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 7,
+  "trajectory": 1452,
+  "frame": 646029,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "silicxuyue@outlook.com"
+  ],
+  "reference": {
+    "paper": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+    "website": "https://silicx.github.io/exUMI/",
+    "authors": "Yue Xu, Litao Wei, Pengyu An, Qingyu Zhang, Yong-Lu Li."
+  },
+  "code_trigger": ""
+}

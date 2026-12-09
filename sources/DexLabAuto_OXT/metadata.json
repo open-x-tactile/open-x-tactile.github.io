@@ -1,0 +1,23 @@
+{
+  "name": "DexLabAuto_OXT",
+  "url": ["https://huggingface.co/datasets/CCJJJJJJJJ/DexLabAuto_OXT"],
+  "version": "1.0.0",
+  "description": "Open-Source tactile manipulation data for testtube handling using dexterous Hand",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "SharpaWave"
+  ],
+  "task": 1,
+  "trajectory": 50,
+  "frame": 13516,
+  "label": [],
+  "contact": ["jchen100@e.ntu.edu.sg"],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

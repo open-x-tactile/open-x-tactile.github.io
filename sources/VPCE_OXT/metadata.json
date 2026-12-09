@@ -1,0 +1,31 @@
+{
+  "name": "VPCE_OXT",
+  "url": [
+    "https://huggingface.co/datasets/VPCE-Review/VPCE_OXT"
+  ],
+  "version": "0.4.0",
+  "description": "VPCE contains 90 manually guided xArm7 demonstrations: 30 each for whiteboard wiping, card swiping and artificial flower insertion, totaling 29,423 aligned frames. Episodes are numbered 0 through 29 within each task. Recording starts with the object already grasped. Observations include wrist RGB, two Xense tactile image channels, marker deformation, measured TCP poses, timestamps and raw gripper motor feedback. Canonical gripper joint index 28 uses a fixed closed-grasp annotation of 0; this is not measured aperture. In the provided reference view, image-left tactile area 0 corresponds to tactile1 and image-right area 1 to tactile2. Marker deformation has shape [T,2,700,3] in native SDK axes and units; it is not calibrated force. The example video shows the full original wrist recording for card episode 28, including preparation before movement. It preserves native 640x480 imagery padded to 640x640. The dataset is private and reviewer access requires owner authorization.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense"
+  ],
+  "sensor_array": [
+    "Xense"
+  ],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 90,
+  "frame": 29423,
+  "label": [
+    "with-supp"
+  ],
+  "contact": [
+    "yfeng630@connect.hkust-gz.edu.cn"
+  ],
+  "reference": {
+    "paper": "Under double-blind review; no public manuscript available.",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

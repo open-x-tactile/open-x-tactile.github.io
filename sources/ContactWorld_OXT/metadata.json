@@ -1,0 +1,29 @@
+{
+  "name": "ContactWorld_OXT",
+  "url": [
+    "https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/ContactWorld_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "ContactWorld is a multimodal benchmark and dataset for learning predictive representations and world models for contact-rich robotic manipulation.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_array": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_state": [],
+  "task": 12,
+  "trajectory": 1872,
+  "frame": 247518,
+  "label": [],
+  "contact": [
+    "zhan5570@purdue.edu"
+  ],
+  "reference": {
+    "paper": "ContactWorld: What Matters in Vision-Tactile World Models for Contact-Rich Manipulation",
+    "website": "https://contact-world.github.io/",
+    "authors": "Zhiyuan Zhang, Pokuang Zhou, Kaidi Zhang, Adeesh Desai, Temitope Amosa, Davood Soleymanzadeh, Jiuzhou Lei, Minghui Zheng, Yu She"
+  },
+  "code_trigger": ""
+}

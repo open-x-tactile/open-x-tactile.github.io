@@ -1,0 +1,29 @@
+{
+  "name": "TacWeave_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/lhh18480116/TacWeave_OXT"
+  ],
+  "version": "v1.2.0",
+  "description": "TacWeave_OXT contains 254 real-world Franka manipulation demonstrations with 106,622 tactile-aligned time steps across bottle sorting, raising a bottle upright, slot insertion, and whiteboard erasing. It includes three RGB views, two GelSight Mini tactile streams, measured arm joints, gripper aperture, and TCP-based wrist poses. Camera and tactile images are 224 x 224 RGB.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 254,
+  "frame": 106622,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "2365538343@qq.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Haohao Li, Jianhua Yang, Yan Huang"
+  },
+  "code_trigger": ""
+}

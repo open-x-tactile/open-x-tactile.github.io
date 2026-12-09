@@ -1,0 +1,32 @@
+{
+  "name": "HumanTouch_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/i0stream6657/HumanTouch_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Contributed by Xspark AI. Human egocentric tactile manipulation data: 11,212 published episodes, 23,613,689 frames at 60 Hz (109.322634 hours), comprising the standard SSD1/SSD2/SSD3 batches. Head RGB is 224x126; wrist cameras and depth are excluded. Includes six regional forces in N per hand, binary contacts, wrist poses, hand joint angles and unitless source-MCAP ADC readings in supplementary_tactile (460 slots per hand, including 100 unused slots).",
+  "type": "human",
+  "sensor_image": [],
+  "sensor_array": [
+    "moxian"
+  ],
+  "sensor_state": [
+    "moxian"
+  ],
+  "label": [
+    "ego",
+    "with-supp"
+  ],
+  "task": 114,
+  "trajectory": 11212,
+  "frame": 23613689,
+  "contact": [
+    "sparklab@xsparkai.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://xsparkai.com/sparklab/humantouch/",
+    "authors": "Chuqiao Lyu, Wenbo Ding, Tianxing Chen, Qi Xiong, Chenze Yu, Eric J Chen, Wenxuan Zhu, Youchen Lai, Raymond Lee, Daniel Li, Kai-Chong Lei, Kehe Ye, Jiahao Zhang, Yuxiao Huo, Xiwen Tan, Weining Lu, Gengqiu Yang, Junhao Gong, Chenxin Lang, Hekun Tian, Shaolong Yang"
+  },
+  "code_trigger": ""
+}

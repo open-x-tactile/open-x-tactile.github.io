@@ -1,0 +1,31 @@
+{
+  "name": "Tacinf_OXT",
+  "url": [
+    "https://huggingface.co/datasets/xiangxin0923/Tacinf_OXT"
+  ],
+  "version": "0.1.0",
+  "description": "Base-frame tactile manipulation: all sources use gripper grasp-frame EEF axes Z forward/X down/Y left; current TCP origins and source timing are retained. The UMI label applies to the UMI subset; Sim contains simulated data.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense_G1_WS"
+  ],
+  "sensor_array": [],
+  "sensor_state": [
+    "Xense_G1_WS"
+  ],
+  "task": 45,
+  "trajectory": 1161,
+  "frame": 157770,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "debbiexinx@hkust-gz.edu.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Qiwei Wu, Xiangyu Chen, Renjing Xu, Xin Xiang"
+  },
+  "code_trigger": ""
+}

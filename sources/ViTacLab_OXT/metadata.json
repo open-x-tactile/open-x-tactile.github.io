@@ -1,0 +1,27 @@
+{
+  "name": "ViTacLab_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/AAAwsy/ViTacLab_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "600 simulated visu-tactile manipulation demonstrations generated with the ViTacLab Xense simulator in Isaac Lab, covering gear assembly, nut threading, and peg insertion. Includes robot states, Cartesian actions, rewards, success labels, RGB images, simulated tactile images, and force/depth/marker diagnostics.",
+  "type": "gripper",
+  "sensor_image": [
+    "XenseSim"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 600,
+  "frame": 179400,
+  "label": [],
+  "contact": [
+    "youlj109@163.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://modelscope.cn/datasets/YouLinjing/ViTacLab-Xense-Manipulation",
+    "authors": "Linjing You, Guanda Li, Wenxuan Li, Hengshuang Zhao, Ruihai Wu"
+  },
+  "code_trigger": ""
+}

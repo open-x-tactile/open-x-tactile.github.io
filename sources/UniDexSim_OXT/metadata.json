@@ -1,0 +1,27 @@
+{
+  "name": "UniDexSim_OXT",
+  "url": [
+    "https://huggingface.co/datasets/mio1026/UniDexSim_OXT"
+  ],
+  "version": "v1.0",
+  "description": "MuJoCo simulation dataset of a Piper dexterous hand scanning six-cell Braille lines with a SharpaWave tactile sensor. It contains 100 expert trajectories with time-aligned RGB observations, arm and hand joint states, 240 × 240 ray-based tactile distance maps, and per-trajectory Braille text annotations.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "SharpaWave"
+  ],
+  "sensor_state": [],
+  "task": 1,
+  "trajectory": 100,
+  "frame": 55000,
+  "label": [],
+  "contact": [
+    "kurihara.mio1026@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

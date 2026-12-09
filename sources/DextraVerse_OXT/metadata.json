@@ -1,0 +1,38 @@
+{
+  "name": "DextraVerse",
+  "url": [
+    "https://huggingface.co/datasets/ntumars/DextraVerse_OXT"
+  ],
+  "version": "1.1.0",
+  "description": "Dexterous manipulation with a Dexmate Vega dual-arm robot and two 22-DoF SharpaWave hands, from the DextraVerse project (NTU). Two real-robot tasks: pick a cube and place it in a box (261 episodes; the arm is teleoperated with a SpaceMouse and the hand is closed by a learned grasp policy) and hold a bottle with the left hand while the right hand unscrews its cap (56 episodes; arms follow Vive trackers on the operator's wrists, fingers are retargeted from data gloves), both with measured SharpaWave fingertip deformation maps and contact forces (the bottle-cap task also carries per-taxel force maps). Three simulated tasks in Isaac (handover, pick and place, stack cube; 300 episodes) with rendered RGB, synthetic deformation maps and PhysX contact forces. Every step carries ego and wrist or scene RGB, arm and hand joint states, wrist poses and per-fingertip tactile data.",
+  "type": "dexhand",
+  "sensor_image": [
+    "SharpaWave",
+    "SharpaTacMapSim"
+  ],
+  "sensor_array": [
+    "SharpaWave"
+  ],
+  "sensor_state": [
+    "SharpaWave",
+    "IsaacPhysXContactForce"
+  ],
+  "task": 5,
+  "trajectory": 617,
+  "frame": 290533,
+  "label": [
+    "ego",
+    "with-supp"
+  ],
+  "contact": [
+    "xiangyu.chen@ntu.edu.sg",
+    "chuhao002@e.ntu.edu.sg",
+    "jiaxiao.shi@ntu.edu.sg"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

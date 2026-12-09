@@ -1,0 +1,31 @@
+{
+    "name": "TRex_OXT",
+    "url": [
+        "https://huggingface.co/datasets/zekaiwang/TRex_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Teleoperated bimanual dexterous manipulation on a Dexmate Vega-1 with two Sharpa Wave hands: 22 motor primitives over 207 objects, with fingertip tactile deformation maps and 6-axis wrenches on all ten fingers. Converted from the public T-Rex Dataset.",
+    "type": "dexhand",
+    "sensor_image": [
+        "SharpaWave"
+    ],
+    "sensor_array": [],
+    "sensor_state": [
+        "SharpaWave"
+    ],
+    "label": [
+        "ego"
+    ],
+    "task": 502,
+    "trajectory": 5464,
+    "frame": 5473459,
+    "contact": [
+        "niudantong.88@berkeley.edu"
+    ],
+    "reference": {
+        "paper": "T-Rex: Tactile-Reactive Dexterous Manipulation",
+        "website": "https://tactile-rex.github.io/",
+        "authors": "Dantong Niu, Zhuoyang Liu, Zekai Wang, Boning Shao, Zhao-Heng Yin, Anirudh Pai, Yuvan Sharma, Stefano Saravalle, Ruijie Zheng, Jing Wang, Ryan Punamiya, Mengda Xu, Yuqi Xie, Yunfan Jiang, Letian Fu, Konstantinos Kallidromitis, Matteo Gioia, Junyi Zhang, Jiaxin Ge, Haiwen Feng, Fabio Galasso, Wei Zhan, David M. Chan, Yutong Bai, Roei Herzig, Jiahui Lei, Fei-Fei Li, Ken Goldberg, Jitendra Malik, Pieter Abbeel, Yuke Zhu, Danfei Xu, Jim Fan, Trevor Darrell."
+    },
+    "code_trigger": ""
+}
