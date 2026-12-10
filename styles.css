@@ -250,7 +250,7 @@ button:disabled {
 
 .hero-sensor-row-bottom {
   margin-left: -180px;
-  animation: heroSensorSlideRight 38s linear infinite;
+  animation: heroSensorSlideRight var(--marquee-duration, 38s) linear infinite;
 }
 
 .hero-sensor-card {

@@ -52,6 +52,19 @@ function sampleRandom(items, count) {
   return clone.slice(0, count).sort((a, b) => a.localeCompare(b));
 }
 
+const MARQUEE_PIXELS_PER_SECOND = 35;
+
+// Marquee keyframes translate by half the track width, so the loop time must
+// grow with the track for the speed to stay constant.
+function setMarqueeSpeed(element, track) {
+  requestAnimationFrame(() => {
+    const distance = track.scrollWidth / 2;
+    if (distance > 0) {
+      element.style.setProperty("--marquee-duration", `${distance / MARQUEE_PIXELS_PER_SECOND}s`);
+    }
+  });
+}
+
 function createMarqueeRow(row, rowClass) {
   const shell = document.createElement("div");
   shell.className = `stats-marquee-row ${rowClass}`;
@@ -66,6 +79,7 @@ function createMarqueeRow(row, rowClass) {
   });
 
   shell.appendChild(track);
+  setMarqueeSpeed(shell, track);
   return shell;
 }
 
@@ -86,6 +100,7 @@ function createInstitutionMarqueeRow(row, rowClass) {
   });
 
   shell.appendChild(track);
+  setMarqueeSpeed(shell, track);
   return shell;
 }
 
@@ -283,6 +298,8 @@ function renderHeroSensorBackground() {
 
     (index % 2 === 0 ? bottomRow : topRow).appendChild(card);
   });
+
+  setMarqueeSpeed(bottomRow, bottomRow);
 }
 
 function buildPieChart(title, counts) {
