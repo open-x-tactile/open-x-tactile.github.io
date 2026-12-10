@@ -78,8 +78,8 @@ def build_marquee_rows(
 def build_image_marquee_rows(
     items: list[dict],
     row_count: int = 3,
-    duration_start: int = 16,
-    duration_step: int = 1,
+    seconds_per_item: float = 3.5,
+    duration_step: int = 4,
     min_items_per_row: int = 4,
 ) -> list[dict]:
     if not items:
@@ -104,7 +104,7 @@ def build_image_marquee_rows(
             {
                 "items": filled_bucket,
                 "direction": "left" if row_index % 2 == 0 else "right",
-                "duration": duration_start + row_index * duration_step,
+                "duration": len(filled_bucket) * seconds_per_item + row_index * duration_step,
             }
         )
 
@@ -351,8 +351,6 @@ def build_site_data() -> dict:
         "institutionRows": build_image_marquee_rows(
             institutions,
             row_count=institution_row_count,
-            duration_start=16,
-            duration_step=1,
             min_items_per_row=4,
         ),
         "keeperContacts": build_keeper_contacts(),

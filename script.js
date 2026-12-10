@@ -100,11 +100,14 @@ function buildInstitutionRows(institutions, rowCount = 3) {
   });
 
   return buckets
-    .map((bucket, rowIndex) => ({
-      items: fillInstitutionRow(bucket, 4),
-      direction: rowIndex % 2 === 0 ? "left" : "right",
-      duration: 16 + rowIndex * 1,
-    }))
+    .map((bucket, rowIndex) => {
+      const items = fillInstitutionRow(bucket, 4);
+      return {
+        items,
+        direction: rowIndex % 2 === 0 ? "left" : "right",
+        duration: items.length * 3.5 + rowIndex * 4,
+      };
+    })
     .filter((row) => row.items.length);
 }
 
