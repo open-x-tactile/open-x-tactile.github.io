@@ -1,0 +1,27 @@
+{
+  "name": "FTP1_VisuoTactile_D_WHEEL_OXT",
+  "url": [
+    "https://huggingface.co/datasets/oxt-placeholder/FTP1_VisuoTactile_D_WHEEL_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Open-Sourced tactile manipulation data from OpenLoong-Community/visuo-tactile, processed by FTP-1 project. The OXT release URL is a placeholder. The original data are available at https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset/tree/main/VisuoTactile_D-WHEEL.",
+  "type": "gripper",
+  "sensor_image": [
+    "ViTaiGF"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "label": [],
+  "task": 23,
+  "trajectory": 3445,
+  "frame": 4870941,
+  "contact": [
+    "ycb24@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "OpenLoong-Community/visual_tactile",
+    "website": "https://www.modelscope.cn/datasets/OpenLoong-Community/visuo-tactile",
+    "authors": "OpenLoong-Community"
+  },
+  "code_trigger": ""
+}

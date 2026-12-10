@@ -1,0 +1,23 @@
+{
+    "name": "ContactBench_v1_OXT",
+    "url": [
+        "https://huggingface.co/datasets/jingyi-xiang/ContactBench_v1_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Real-world demonstrations from ContactBench 1.0, collected with a customized UMI hand-held parallel-jaw gripper carrying a RealSense D435i wrist camera and two GelSight Mini tactile sensors on custom 3D-printed fingers, tracked with HTC VIVE and recorded at 24 Hz. Covers four contact-rich tasks: thread nut onto screw, tighten screw with Allen key, plug in charger, and turn doorknob to open door (100 demonstrations each, 399 after filtering). Processed into the FTP-1 format.",
+    "type": "gripper",
+    "sensor_image": ["GelSightMini"],
+    "sensor_array": [],
+    "sensor_state": [],
+    "label": ["umi"],
+    "task": 4,
+    "trajectory": 399,
+    "frame": 138497,
+    "contact": ["jingyix4@illinois.edu"],
+    "reference": {
+        "paper": "ContactBench 1.0: A Benchmark for Everyday Contact-Rich Robotic Manipulation",
+        "website": "https://jingyi-xiang.github.io/contactbench",
+        "authors": "Jingyi Xiang, Yixuan Wang, Jeannette Bohg, Wenzhen Yuan."
+    },
+    "code_trigger": ""
+}

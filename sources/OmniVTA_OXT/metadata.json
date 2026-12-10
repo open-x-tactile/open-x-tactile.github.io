@@ -1,0 +1,29 @@
+{
+  "name": "OmniVTA_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/zangyujie/OmniVTA_OXT"
+  ],
+  "version": "0.1.2-prerelease",
+  "description": "Selected OmniVitac xArm single-arm manipulation episodes with wrist and external RGB, two Xense Photon tactile images and deformation maps. No force sensor. Gripper aperture uses the contributor-specified nominal 0 to 8 cm linear scale, with original scalars and imputation flags preserved. Eight source trajectories with a frozen tactile2 channel are excluded in this revision. FTP-1 revision: wrist orientation is right-composed with Rz(-90 degrees), positions unchanged; per-frame task text is stored as sub_task_instruction.",
+  "type": "gripper",
+  "sensor_image": [
+    "XensePhoton"
+  ],
+  "sensor_array": [
+    "XensePhoton"
+  ],
+  "sensor_state": [],
+  "task": 17,
+  "trajectory": 837,
+  "frame": 411355,
+  "label": [],
+  "contact": [
+    "zangyujie@u.nus.edu"
+  ],
+  "reference": {
+    "paper": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation (https://arxiv.org/abs/2603.19201)",
+    "website": "https://huggingface.co/datasets/tars-robotics/OmniVitac",
+    "authors": "Original OmniVTA authors; subset preparation contact: Yujie Zang, TARS Robotics"
+  },
+  "code_trigger": ""
+}

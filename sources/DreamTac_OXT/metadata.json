@@ -1,0 +1,27 @@
+{
+  "name": "DreamTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/cloudfan/DreamTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "DreamTac is a contact-rich robot manipulation dataset collected with a Franka Emika Panda, two synchronized RGB cameras, and two Xense Photon vision-based tactile sensors mounted on the gripper fingertips.",
+  "type": "gripper",
+  "sensor_image": [
+    "XensePhoton"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 12,
+  "trajectory": 703,
+  "frame": 506078,
+  "label": [],
+  "contact": [
+    "e1373933@u.nus.edu"
+  ],
+  "reference": {
+    "paper": "Dream-Tac: A Unified Tactile World Action Model for Contact-Rich Robot Manipulation",
+    "website": "https://github.com/LYFCLOUDFAN/Dream-Tac",
+    "authors": "Yunfan Lou, Yifan Ye, Yankai Fu, Jun Cen, Xiaowei Chi, Yaoxu Lyu"
+  },
+  "code_trigger": ""
+}

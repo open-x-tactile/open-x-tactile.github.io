@@ -1,0 +1,27 @@
+{
+    "name": "A2World_OXT",
+    "url": [
+        "https://www.modelscope.cn/datasets/hairuoliu/A2World_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Bimanual Flexiv tabletop manipulation data with end-effector 6-axis force/torque, 20 tasks covering deformable, articulated, rigid and liquid objects as well as long-horizon tasks.",
+    "type": "gripper",
+    "sensor_image": [],
+    "sensor_array": [],
+    "sensor_state": [
+        "FlexivGripperTorque"
+    ],
+    "task": 20,
+    "trajectory": 7458,
+    "frame": 7004617,
+    "label": [],
+    "contact": [
+        "hairuoliu@sii.edu.cn"
+    ],
+    "reference": {
+        "paper": "Learning Transferable Dynamics Priors from Action to World Modeling",
+        "website": "https://logosroboticsgroup.github.io/A2World/",
+        "authors": "Ze Huang, Jiahui Zhang, Hairuo Liu, Chenxi Zhang, Ran Cheng, Li Zhang."
+    },
+    "code_trigger": ""
+}

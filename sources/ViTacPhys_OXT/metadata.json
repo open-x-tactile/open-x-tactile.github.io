@@ -1,0 +1,27 @@
+{
+  "name": "ViTacPhys_OXT",
+  "url": [
+    "https://huggingface.co/datasets/XCZ001/ViTacPhys_OXT"
+  ],
+  "version": "1.1.2",
+  "description": "ViTacPhys_OXT: Vision-Tactile Physical Properties Dataset. 16 contributor-recorded robotic sequences with RGB, GelSight Mini tactile images, TCP pose and gripper state. Authors: Xueyang Kang, Yu Sen TO, Meijie Chen, Ma Yujian, Li Qiang. Institution: Nanyang Technological University.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 16,
+  "trajectory": 16,
+  "frame": 3573,
+  "label": [],
+  "contact": [
+    "xueyang.kang@ntu.edu.sg"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

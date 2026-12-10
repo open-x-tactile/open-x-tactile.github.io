@@ -1,0 +1,27 @@
+{
+  "name": "Robomind2_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/JackHCK/Robomind2_OXT"
+  ],
+  "version": "0.3.1",
+  "description": "Open-X-Tactile contribution of 54 published RoboMIND 2.0 Agilex-mobile tasks with real tactile data. Includes front RGB, dual-arm joints, gripper observations, and raw six-channel Tashan TS-E-A tactile data. Image, joint, and tactile observations were not interpolated. Source camera timestamps have one-second resolution; exported subsecond timestamps are uniform within-bin estimates, not measured subsecond times. Within-episode gaps remain and are documented in the timing audit. No wrist poses, verified physical synchronization, or VLM pass are claimed.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "Tashan"
+  ],
+  "task": 54,
+  "trajectory": 8974,
+  "frame": 15319690,
+  "label": [],
+  "contact": [
+    "2501111947@stu.pku.edu.cn"
+  ],
+  "reference": {
+    "paper": "https://arxiv.org/abs/2512.24653",
+    "website": "https://modelscope.cn/datasets/X-Humanoid/RoboMIND2.0-Agilex-mobile",
+    "authors": "Chengkai Hou, Kun Wu, Jiaming Liu, Zhengping Che, et al. (upstream RoboMIND 2.0 authors)"
+  },
+  "code_trigger": ""
+}

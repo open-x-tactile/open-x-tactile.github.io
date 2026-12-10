@@ -1,0 +1,30 @@
+{
+  "name": "MT_EAI_1_OXT",
+  "url": [
+    "https://huggingface.co/datasets/raoshuihui/MT_EAI_1_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "MT_EAI_1_OXT contains tactile manipulation demonstrations collected by Meituan. The single-arm Pika platform records at 25 Hz with two TactaS48 pads. The dual-arm Tianji M3/M6 platforms record at 20 Hz with DMTacW2M pads. The archives include RGB observations, joint measurements, wrist poses, tactile measurements and task instructions.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [
+    "DMTacW2M"
+  ],
+  "sensor_state": [
+    "TactaS48"
+  ],
+  "task": 42,
+  "trajectory": 5391,
+  "frame": 3659363,
+  "label": [],
+  "contact": [
+    "raoshuihui@meituan.com",
+    "zhenghuaihang@meituan.com"
+  ],
+  "reference": {
+    "paper": "TORL-VLA: Tactile-Guided Online Reinforcement Learning for Contact-Rich Manipulation",
+    "website": "https://torl-vla.github.io/",
+    "authors": "Huaihang Zheng, Yi Yang, Kai Ma, Shenglin Xu, Tian Xie, Guozheng Li, Xiangyu Wang, Shuihui Rao, Yiren Ma, Si Liu, Yinian Mao, Baoxu Liu"
+  },
+  "code_trigger": ""
+}

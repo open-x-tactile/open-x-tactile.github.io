@@ -1,0 +1,23 @@
+{
+    "name": "OpenTAC_paxini_OXT",
+    "url": [
+        "https://www.modelscope.cn/datasets/tanjiazheng/OpenTAC_paxini_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "OpenTAC_paxini_OXT is a visual-tactile manipulation dataset collected by HIRobotLab, South China University of Technology, using a Piper-X follower arm with a Nero two-finger gripper under leader-arm teleoperation. Two identical paxini sensors are mounted on the gripper fingertips. RGB observations come from a fixed external Intel RealSense D455 and a wrist-mounted Sonix/Dabai DC1. The tactile sensor identifier is paxini. No camera extrinsic calibration or additional standard-gripper coordinate conversion has been performed.",
+    "type": "gripper",
+    "sensor_image": ["Paxini"],
+    "sensor_array": [],
+    "sensor_state": [],
+    "label": ["with-supp"],
+    "task": 6,
+    "trajectory": 524,
+    "frame": 132043,
+    "contact": ["tanjiazheng1992@163.com"],
+    "reference": {
+        "paper": "",
+        "website": "",
+        "authors": "Siyuan Ye, Bin Chen, Xiaolai Chen, Jiazheng Tan, Zhenyu Lu"
+    },
+    "code_trigger": "" 
+}

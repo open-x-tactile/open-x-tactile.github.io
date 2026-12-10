@@ -1,0 +1,30 @@
+{
+  "name": "TacGB",
+  "url": [
+    "https://huggingface.co/datasets/jeffwli/TacGB"
+  ],
+  "version": "1.2.0",
+  "description": "Human demonstrations with visual, tactile, and proprioceptive observations for four contact-rich manipulation tasks, recorded with bare sensors and TacGB-equipped sensors. Includes robot teleoperation and handheld iPhUMI recordings. Background faces are pixelated in the released RGB streams. Data collection contributors: Wenjie Li, Binyu Yang, and Chensheng Peng.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [
+    "Tachin32x32",
+    "FlexiTac12x32"
+  ],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 810,
+  "frame": 263917,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "jeffwli@berkeley.edu"
+  ],
+  "reference": {
+    "paper": "TacGooseBumps (TacGB): Retrofitting Normal-Only Tactile Sensors with Shear Encoding for Learning Contact-Rich Manipulation",
+    "website": "https://jeffwli.github.io/tacgb/",
+    "authors": "Wenjie Li, Binyu Yang, Yuxin Chen, Ambrose Wang, Masayoshi Tomizuka"
+  },
+  "code_trigger": ""
+}

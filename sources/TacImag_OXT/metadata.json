@@ -1,0 +1,29 @@
+{
+  "name": "TacImag_OXT",
+  "url": [
+    "https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/TacImag_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Real-world contact-rich robot manipulation demonstrations collected with a Franka Panda robot, a parallel gripper, and a GelSight Wedge R1.5 tactile sensor. The dataset contains seat-belt buckle insertion, whiteboard wiping, light-bulb installation, and ball sorting. Each trajectory includes RGB observations, robot proprioception, GelSight TacRGB, and a marker-displacement-derived TacFF matrix.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_array": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_state": [],
+  "label": [],
+  "task": 4,
+  "trajectory": 235,
+  "frame": 41290,
+  "contact": [
+    "zhan5570@purdue.edu"
+  ],
+  "reference": {
+    "paper": "Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations",
+    "website": "https://tacimag.github.io/",
+    "authors": "Zhiyuan Zhang, Adeesh Desai, Jyun-Chi Hu, Yosuke Saka, Quan Khanh Luu, Jiuzhou Lei, Davood Soleymanzadeh, Bihao Zhang, Minghui Zheng, Yu She"
+  },
+  "code_trigger": ""
+}

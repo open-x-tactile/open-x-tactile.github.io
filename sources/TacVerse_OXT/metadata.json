@@ -1,0 +1,29 @@
+{
+  "name": "TacVerse_OXT",
+  "url": [
+    "https://huggingface.co/datasets/Vertax/TacVerse_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Bimanual visuotactile gripper manipulation data collected with XenseNeutron tactile sensors on UMI-style handheld grippers. NOTE ON READING: the video arrays (*_wrist_camera_rgb, *_tactile_data_gripper, camera_ego_rgb) use a custom zarr codec named 'xense.h264' — the source H.264 bitstream is stored as-is, so the frames are bit-exact to the original recordings. Install the bundled h264_codec_pkg once (download the h264_codec_pkg/ folder from the dataset repository, then pip install ./h264_codec_pkg) and zarr will decode these arrays transparently; no change to any reader code is needed. All other arrays use standard zstd. See README.md in the dataset repository root for details and a verification snippet.",
+  "type": "gripper",
+  "sensor_image": [
+    "XenseNeutron"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 171,
+  "trajectory": 66280,
+  "frame": 138382131,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "dylan@xenserobotics.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://huggingface.co/datasets/Vertax/TacVerse_OXT",
+    "authors": "Xense Robotics"
+  },
+  "code_trigger": ""
+}

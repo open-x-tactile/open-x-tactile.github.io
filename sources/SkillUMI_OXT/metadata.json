@@ -1,0 +1,29 @@
+{
+  "name": "SkillUMI_OXT",
+  "url": [
+    "https://huggingface.co/datasets/amirsh1376/SkillUMI_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Handheld UMI gripper with an Intel RealSense D455 wrist camera and dual GelSight Mini visuotactile sensors performing three contact-rich, long-horizon tasks (bottle capping, lamp bulb replacement, blind cube search), each decomposed into language-labeled skills (reach, grasp, align, slide, twist, ...). Collected for SkillFormer.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 397,
+  "frame": 322114,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "amirsh@umd.edu"
+  ],
+  "reference": {
+    "paper": "What to Attend, What to Keep: Skill-Conditioned Visuotactile Representation with Progress-Guided Event Memory",
+    "website": "https://what-to-attend-what-to-keep.github.io/",
+    "authors": "Amir-Hossein Shahidzadeh, Shanthosh Mageswari, Soroush Etemad, Furong Huang, Cornelia Fermüller, Yiannis Aloimonos"
+  },
+  "code_trigger": ""
+}

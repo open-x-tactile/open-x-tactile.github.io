@@ -1,0 +1,29 @@
+{
+  "name": "OpenNeoData_OXT",
+  "url": [
+    "https://huggingface.co/datasets/NeoteAI/OpenNeoData_OXT"
+  ],
+  "version": "0.1.0",
+  "description": "Native-resolution robot and UMI manipulation recordings derived from OpenNeoData. Camera RGB and InTacS1 tactile images use lossy JPEG at quality 90 with 4:4:4 chroma sampling. Numerical arrays use lossless storage. Parallel-jaw opening in metres uses gripper slot 28. Tactile areas 0 and 1 denote left and right pads within each gripper. Dual-arm fixed robots retain measured joints. UMI wrist trajectories use the recorded common tracking frame.",
+  "type": "gripper",
+  "sensor_image": [
+    "InTacS1"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 1365,
+  "trajectory": 1365,
+  "frame": 2018742,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "yangtianqwer@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData",
+    "authors": "NeoteAI"
+  },
+  "code_trigger": ""
+}

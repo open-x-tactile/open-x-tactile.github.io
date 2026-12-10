@@ -1,0 +1,29 @@
+{
+  "name": "TactileWAM_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/AAAwsy/TactileWAM_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Single-arm xArm6 teleoperation demonstrations with wrist and external RGB cameras and two Xense tactile pads, covering six task subsets.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense"
+  ],
+  "sensor_array": [
+    "Xense"
+  ],
+  "sensor_state": [],
+  "task": 6,
+  "trajectory": 272,
+  "frame": 127892,
+  "label": [],
+  "contact": [
+    "wsy020330@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Siyu Wu, Linjing You, Junjie Zhu, Changhao Zhang, Jian Liu"
+  },
+  "code_trigger": ""
+}

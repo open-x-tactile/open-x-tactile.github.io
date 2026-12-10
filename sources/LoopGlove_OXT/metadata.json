@@ -1,0 +1,29 @@
+{
+  "name": "LoopGlove_OXT",
+  "url": [
+    "https://huggingface.co/datasets/WhyPeace/LoopGlove_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "LoopGlove is an egocentric bimanual table-assembly dataset from Loopeva, recorded with Moxian fabric tactile gloves and VIVE trackers. Observed human keypoints are retained for visualization; finger joint angles are retargeted to Wuji Hand2.2. Poses are expressed in the static head camera optical frame, with wrist positions at the original VIVE tracker origins.",
+  "type": "human",
+  "sensor_image": [],
+  "sensor_array": [
+    "MoxianFabricGlove"
+  ],
+  "sensor_state": [],
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "1091537104w@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Haoyu Wei, Xiuwei Xu, Wenxuan Guo, Yirui Wang"
+  },
+  "code_trigger": "",
+  "task": 1,
+  "trajectory": 7148,
+  "frame": 1771492
+}

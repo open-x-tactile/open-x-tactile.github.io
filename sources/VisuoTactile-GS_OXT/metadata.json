@@ -1,0 +1,27 @@
+{
+  "name": "VisuoTactile-GS_OXT",
+  "url": [
+    "https://huggingface.co/datasets/jsun/VisuoTactile-GS_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Pose-paired RGB and DenseTact surface-scanning contacts for 3D reconstruction. The three stored episodes are contact collections, not continuous manipulation demonstrations. RGB and tactile were captured separately and paired by pose; timestamps do not establish capture synchronization.",
+  "type": "gripper",
+  "sensor_image": [
+    "DenseTact"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 3,
+  "frame": 413,
+  "label": [],
+  "contact": [
+    "jkaisun1@gmail.com"
+  ],
+  "reference": {
+    "paper": "Touch-GS: Visual-Tactile Supervised 3D Gaussian Splatting",
+    "website": "https://touch-gs.github.io/",
+    "authors": "Aiden Swann, Matthew Strong, Won Kyung Do, Gadiel Sznaier Camps, Mac Schwager, Monroe Kennedy III"
+  },
+  "code_trigger": ""
+}

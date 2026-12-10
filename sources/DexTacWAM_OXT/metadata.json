@@ -1,0 +1,27 @@
+{
+    "name": "DexTacWAM_OXT",
+    "url": [
+        "https://huggingface.co/datasets/JensenYuan/DexTacWAM_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Real-world bimanual dexterous manipulation on a Dexmate humanoid with two Sharpa Wave hands and SharpaWave fingertip visuo-tactile sensors on all ten fingers: picking a cherry tomato with tongs, unscrewing a bottle cap, unstacking bowls, placing a cube, cube handover, and whiteboard wiping.",
+    "type": "dexhand",
+    "sensor_image": [
+        "SharpaWave"
+    ],
+    "sensor_array": [],
+    "sensor_state": [],
+    "task": 6,
+    "trajectory": 595,
+    "frame": 314281,
+    "label": [],
+    "contact": [
+        "haorany7@illinois.edu"
+    ],
+    "reference": {
+        "paper": "DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation",
+        "website": "https://dextacwam.github.io/",
+        "authors": "Haoran Yuan, Zekai Wang, Boning Shao, Haoran Lu, Trevor Darrell, Ismini Lourentzou, Wei Zhan."
+    },
+    "code_trigger": ""
+}

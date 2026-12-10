@@ -1,0 +1,31 @@
+{
+    "name": "EgoExplorer_OXT",
+    "url": [
+        "https://huggingface.co/datasets/InternRobotics/EgoExplorer_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "a 100-hour vision–motion–touch observatory of human loco-manipulation, captured in situ with a wearable rig and zero instrumentation in the room.",
+    "type": "dexhand",
+    "sensor_image": [],
+    "sensor_array": [
+        "WujiGlove"
+    ],
+    "sensor_state": [
+        "WujiGlove"
+    ],
+    "label": [
+        "ego"
+    ],
+    "task": 11,
+    "trajectory": 1513,
+    "frame": 6183563,
+    "contact": [
+        "zhouyunsong@pjlab.org.cn"
+    ],
+    "reference": {
+        "paper": "https://arxiv.org/html/2610.18872v1",
+        "website": "https://internrobotics.github.io/egoexplorer.github.io/",
+        "authors": "Yunsong Zhou,Xuekun Jiang,Haiqi Shen,Hangxu Liu,Chaojian Shi,Yujie Liu,Jingyuan Li,Haoran Yang,Jiafei Cao,Dongzhan Zhou,Dong Wang,Yao Mu,Chunhua Shen,Weinan Zhang"
+    },
+    "code_trigger": ""
+}

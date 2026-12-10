@@ -1,0 +1,29 @@
+{
+  "name": "BiTacMan",
+  "url": [
+    "https://www.modelscope.cn/datasets/l0ngyan/BiTacMan_OXT/"
+  ],
+  "version": "2.0.0",
+  "description": "BiTacMan builds upon the UMI paradigm with key enhancements in multimodality, precision-portability synergy, replayability, and data flywheel.",
+  "type": "gripper",
+  "sensor_image": [
+    "MCTac"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 7,
+  "trajectory": 1703,
+  "frame": 492785,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "im.longyanwu@gmail.com"
+  ],
+  "reference": {
+    "paper": "BiTacMan: Tactile-aware data collection system for contact-rich bimanual manipulation",
+    "website": "https://opendrivelab.com/BiTacMan",
+    "authors": "Longyan Wu, Jieji Ren, Chenghang Jiang, Checheng Yu, Junxi Zhou, Shijia Peng, Weibo Lin, Ningbin Zhang, Ran Huang, Hongyang Li, Li Chen, Guoying Gu"
+  },
+  "code_trigger": ""
+}

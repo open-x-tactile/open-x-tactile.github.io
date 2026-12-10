@@ -1,0 +1,27 @@
+{
+  "name": "UniVTAC_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/byml2024/UniVTAC_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Open-source simulated visuo-tactile manipulation data from UniVTAC, converted to the FTP-1/OXT format.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "label": [],
+  "task": 8,
+  "trajectory": 800,
+  "frame": 152080,
+  "contact": [
+    "baijunchen2004@gmail.com"
+  ],
+  "reference": {
+    "paper": "UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking",
+    "website": "https://univtac.github.io/",
+    "authors": "Baijun Chen, Weijie Wan, Tianxing Chen, Congsheng Xu, Xianda Guo, Yuanyang Qi, Haojie Zhang, Longyan Wu, Tianling Xu, Zixuan Li, Yizhe Wu, Rui Li, Xiaokang Yang, Ping Luo, Wei Sui, Yao Mu."
+  },
+  "code_trigger": ""
+}

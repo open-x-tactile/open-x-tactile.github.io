@@ -1,0 +1,29 @@
+{
+  "name": "RMtac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/XixinZhang/RMtac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Handheld UMI-style tactile manipulation across three kitchen tasks: pick up and crack an egg, squeeze an oil bottle to pour oil into a pan, and scoop a fried egg from the pan onto toast. GoPro fisheye wrist camera, T265 wrist pose (first frame = identity), ArUco-derived gripper width, and dual FlexiTac 12x32 piezoresistive fingertip arrays, frame-aligned at 30 Hz.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [
+    "FlexiTac"
+  ],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 343,
+  "frame": 169051,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "xixinzhang96@gmail.com"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://huggingface.co/datasets/XixinZhang/RMtac_OXT",
+    "authors": "Xixin Zhang, Mengzhao Jia, Yang Lin, Xiaobai Liu"
+  },
+  "code_trigger": ""
+}

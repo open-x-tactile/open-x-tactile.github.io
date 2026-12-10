@@ -1,0 +1,29 @@
+{
+  "name": "FreeTacMan_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/l0ngyan/FreeTacMan_OXT"
+  ],
+  "version": "2.0.0",
+  "description": "FreeTacMan is a robot-free, human-centric visuo-tactile data collection system that enables the efficient transfer of human visual, tactile , and motor skills to robots. It facilitates the collection of large-scale, contact-rich manipulation datasets.",
+  "type": "gripper",
+  "sensor_image": [
+    "MCTac"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 46,
+  "trajectory": 6426,
+  "frame": 1716883,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "im.longyanwu@gmail.com"
+  ],
+  "reference": {
+    "paper": "FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation",
+    "website": "http://opendrivelab.com/freetacman",
+    "authors": "Longyan Wu, Checheng Yu, Jieji Ren, Li Chen, Yufei Jiang, Ran Huang, Guoying Gu, Hongyang Li"
+  },
+  "code_trigger": ""
+}

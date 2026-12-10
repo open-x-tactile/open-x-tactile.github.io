@@ -1,0 +1,29 @@
+{
+  "name": "DexT2_OXT",
+  "url": [
+    "https://huggingface.co/datasets/airis-lab-ufl/DexT2_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Egocentric human manipulation trajectories with synchronized RGB, hand state, pose, language instructions, and bilateral WujiGlove tactile regions (15 MTTS functional areas per hand, [T, 15, 293] zero-padded without NaNs), exported in the FTP-1 / Open-X-Tactile format.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "WujiGlove"
+  ],
+  "task": 32,
+  "trajectory": 937,
+  "frame": 407867,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "songr@ufl.edu"
+  ],
+  "reference": {
+    "paper": "TBA",
+    "website": "https://airis-lab-ufl.github.io/DexT2/",
+    "authors": "Ruojing Song, Mingyuan Gao, Shuai Li"
+  },
+  "code_trigger": ""
+}

@@ -1,0 +1,27 @@
+{
+  "name": "DexHOITac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/lilfiiiiish/DexHOITac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Human manipulation recordings with juqiao glove ADC taxel arrays and reconstructed hand states. Contributing institutions: NIRC Computer Vision Lab and Addx Technology.",
+  "type": "human",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "juqiao_glove"
+  ],
+  "task": 11,
+  "trajectory": 12,
+  "frame": 7122,
+  "label": [],
+  "contact": [
+    "pantingls@bupt.edu.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": ""
+}

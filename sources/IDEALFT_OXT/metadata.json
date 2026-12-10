@@ -1,0 +1,29 @@
+{
+  "name": "IDEALFT_OXT",
+  "url": [
+    "https://huggingface.co/datasets/Alan0928/IDEALFT_OXT"
+  ],
+  "version": "1.0.2",
+  "description": "125 curated successful Franka FR3 teleoperation demonstrations across wipe board, push button, insert pen, and hang tape, with two RGB camera views, seven arm joints, normalized gripper opening, recorded command targets, and six-axis wrist force/torque data. Native EEF observations are retained as raw data; the unaligned standard right_wrist_pose field is omitted. Native recordings and OXT-layout Zarr v2 task archives are provided.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "SRIM3813A1"
+  ],
+  "task": 4,
+  "trajectory": 125,
+  "frame": 42195,
+  "label": [
+    "with-supp"
+  ],
+  "contact": [
+    "tianqizh@cs.unc.edu"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "https://huggingface.co/datasets/Alan0928/IDEALFT_OXT",
+    "authors": "Tianqi Zhang, Zixian Liu, Zhenyu Wei, Yu Fang, Cunxin Fan, Mingyu Ding"
+  },
+  "code_trigger": ""
+}

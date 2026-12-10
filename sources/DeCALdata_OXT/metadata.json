@@ -1,0 +1,29 @@
+{
+  "name": "DeCALdata_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/Aureleo/DeCALdata_OXT"
+  ],
+  "version": "V1.0",
+  "description": "Dataset for DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination",
+  "type": "dexhand",
+  "sensor_image": [
+    "SharpaWave"
+  ],
+  "sensor_array": [],
+  "sensor_state": [
+    "SharpaWave"
+  ],
+  "task": 13,
+  "trajectory": 1279,
+  "frame": 1989891,
+  "label": [],
+  "contact": [
+    "yankaifu.aur@gmail.com"
+  ],
+  "reference": {
+    "paper": "DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination",
+    "website": "https://aureleopku.github.io/DeCAL/",
+    "authors": "Yankai Fu, Ning Chen, Junkai Zhao, Heng Zhang, Guocai Yao, Pengwei Wang, Zhongyuan Wang, Shanghang Zhang"
+  },
+  "code_trigger": ""
+}

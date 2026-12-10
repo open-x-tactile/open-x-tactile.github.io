@@ -1,0 +1,29 @@
+{
+  "name": "OpenViTac_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/FVLRepo/OpenViTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Visuo-tactile manipulation data from OpenViTac.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini",
+    "NeoteAI",
+    "Xense"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 30,
+  "trajectory": 6699,
+  "frame": 2171282,
+  "label": [],
+  "contact": [
+    "victorwu001219@gmail.com"
+  ],
+  "reference": {
+    "paper": "OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework",
+    "website": "https://fvl-repo.github.io/OpenViTac/",
+    "authors": "Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, Shengqi Xu, Xingyao Lin, Zijie Diao, Zhaoxiang Liu, Shiguo Lian, Shunlin Lu, Shihao Zhao, Ziyi Ye, Zuxuan Wu, Yu-Gang Jiang"
+  },
+  "code_trigger": ""
+}

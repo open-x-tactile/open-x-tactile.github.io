@@ -1,0 +1,29 @@
+{
+  "name": "TactileVLA_OXT",
+  "url": [
+    "https://huggingface.co/datasets/runner21st/TactileVLA_OXT"
+  ],
+  "version": "2026-09-11",
+  "description": "Tactile manipulation demonstrations covering charger insertion and board wiping. Timestamps were synthesized independently for each episode as arange(episode_length)/60 seconds because the source recordings did not contain measured timestamps.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [],
+  "sensor_state": [
+    "Contactile"
+  ],
+  "task": 2,
+  "trajectory": 501,
+  "frame": 312858,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "runner21st@gmail.com"
+  ],
+  "reference": {
+    "paper": "Tactile-VLA",
+    "website": "https://huggingface.co/datasets/runner21st/TactileVLA_OXT",
+    "authors": "Shuo Wang, Jialei Huang, Hanyuan Xu"
+  },
+  "code_trigger": ""
+}

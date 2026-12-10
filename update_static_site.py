@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import random
 from pathlib import Path
+from urllib.parse import quote
 
 
 ROOT = Path(__file__).resolve().parent
@@ -12,6 +13,7 @@ INSTITUTIONS_DIR = SOURCES_DIR / "00_institutions"
 OUTPUT_JSON = ROOT / "site-data.json"
 OUTPUT_JS = ROOT / "site-data.js"
 KEEPER_JSON = ROOT / "keeper.json"
+STATISTICS_OVERRIDES_JSON = ROOT / "statistics_overrides.json"
 
 
 def list_image_files(directory: Path, web_prefix: str) -> list[dict]:
@@ -21,7 +23,7 @@ def list_image_files(directory: Path, web_prefix: str) -> list[dict]:
     files = [
         {
             "name": file.stem,
-            "file": f"{web_prefix}/{file.name}",
+            "file": f"{web_prefix}/{quote(file.name)}",
         }
         for file in directory.iterdir()
         if file.is_file() and file.suffix.lower() in {".png", ".jpg", ".jpeg", ".svg", ".webp"}
@@ -209,10 +211,17 @@ def build_statistics(datasets: list[dict]) -> dict:
         for kind in dataset["sensorKinds"]:
             sensor_kind_counts[kind] = sensor_kind_counts.get(kind, 0) + 1
 
+    overrides = (
+        json.loads(STATISTICS_OVERRIDES_JSON.read_text(encoding="utf-8"))
+        if STATISTICS_OVERRIDES_JSON.exists()
+        else {}
+    )
+    task_counts = overrides.get("taskCounts", {})
+
     return {
         "datasetCount": len(datasets),
-        "uniqueSensorCount": len(all_sensors),
-        "totalTaskCount": sum(dataset["task"] for dataset in datasets),
+        "uniqueSensorCount": overrides.get("uniqueSensorCount", len(all_sensors)),
+        "totalTaskCount": sum(task_counts.get(dataset["id"], dataset["task"]) for dataset in datasets),
         "totalTrajectoryCount": sum(dataset["trajectory"] for dataset in datasets),
         "totalFrameCount": sum(dataset["frame"] for dataset in datasets),
         "allSensors": all_sensors,

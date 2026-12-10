@@ -1,0 +1,31 @@
+{
+  "name": "DexManiTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/xinpan/DexManiTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "FR3 gripper manipulation trajectories with synchronized D435 main-view RGB, D405 wrist RGB, Xense vision-based tactile images, dense force fields, and force resultants.",
+  "type": "gripper",
+  "sensor_image": [
+    "Xense"
+  ],
+  "sensor_array": [
+    "Xense"
+  ],
+  "sensor_state": [
+    "Xense"
+  ],
+  "task": 5,
+  "trajectory": 337,
+  "frame": 29802,
+  "contact": [
+    "mengxinpan2024@ia.ac.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": ""
+  },
+  "code_trigger": "",
+  "label": []
+}

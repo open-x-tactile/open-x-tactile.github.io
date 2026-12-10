@@ -1,0 +1,29 @@
+{
+  "url": [
+    "https://huggingface.co/datasets/tianyuwang01/TacDexter_OXT"
+  ],
+  "contact": [
+    "wangty153@gmail.com"
+  ],
+  "label": [
+    "with-supp"
+  ],
+  "code_trigger": "",
+  "reference": {
+    "paper": "Towards Human-level Dexterous Teleoperation (TeleDexter), arXiv:2607.11481, https://arxiv.org/abs/2607.11481",
+    "website": "https://bigai-dex.github.io/blog/teledexter/",
+    "authors": "Puhao Li, Zeyuan Chen, Yingying Wu, Pengkun Wei, Yuyang Li, Tianyu Wang, Jiaxiao Shi, Mingrui Yu, Baoxiong Jia, Song-chun Zhu, Tengyu Liu, Siyuan Huang."
+  },
+  "description": "Real-world dexterous manipulation demonstrations collected through TeleDexter teleoperation using a Franka arm and a right Sharpa Wave hand. Two task groups cover screwing a light bulb into a socket and using a brush to sweep a cube into a designated cell or cubes into a dustpan. Includes RGB, wrist poses, 22 hand-joint angles, primary five-fingertip deformation images, supplementary F6 force/torque signals, original timestamps and language instructions. Version 1.0.0 contains 221 trajectories and 195,442 frames in four distinct collection batches. bulb_tac_80 contains front RGB only; the other three batches also include wrist RGB.",
+  "name": "TacDexter_OXT",
+  "version": "1.0.0",
+  "type": "dexhand",
+  "task": 2,
+  "trajectory": 221,
+  "frame": 195442,
+  "sensor_image": [
+    "SharpaWave"
+  ],
+  "sensor_array": [],
+  "sensor_state": []
+}

@@ -1,0 +1,29 @@
+{
+    "name": "WujiTacData_OXT",
+    "url": [
+        "https://www.modelscope.cn/datasets/Imnondeersty/WujiTacData_OXT"
+    ],
+    "version": "1.0.0",
+    "description": "Teleoperated dexterous manipulation data from two Wuji Hand 2 dexterous hands on Tianji arms, with fingertip tactile sensing on all ten fingertips. Head camera and two wrist cameras at 30 Hz. 45 tasks: single-hand and alternating-hands pick-and-place of everyday objects into boxes and baskets, cup stacking, Lego assembly, screwing a nut, plugging in a charger and dealing cards. Arm and hand joints are teleoperation command values; tactile is the 3D force (N) of each fingertip.",
+    "type": "dexhand",
+    "sensor_image": [],
+    "sensor_array": [],
+    "sensor_state": [
+        "WujiHand2"
+    ],
+    "task": 45,
+    "trajectory": 9246,
+    "frame": 10636917,
+    "label": [
+        "ego"
+    ],
+    "contact": [
+        "yuan.zhen@wuji.tech"
+    ],
+    "reference": {
+        "paper": "",
+        "website": "",
+        "authors": ""
+    },
+    "code_trigger": ""
+}

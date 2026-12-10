@@ -1,0 +1,31 @@
+{
+  "name": "SharpaDex_OXT",
+  "url": [
+    "https://huggingface.co/datasets/oxt-placeholder/SharpaDex_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "SharpaDex v1.0 contains real-world bimanual teleoperation demonstrations on the Sharpa North robot with two Sharpa Wave hands. The source release provides four RGB views, tactile deformation and raw tactile video, and six-axis force/torque measurements at each of ten fingertips. Counts cover 495 collection seasons at 30 Hz and count the LeRobot v2.1 and v3.0 exports once. The OXT release URL is a placeholder. The original data are available at https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0.",
+  "type": "dexhand",
+  "sensor_image": [
+    "SharpaWave"
+  ],
+  "sensor_array": [],
+  "sensor_state": [
+    "SharpaWave"
+  ],
+  "task": 59,
+  "trajectory": 28993,
+  "frame": 32396172,
+  "label": [
+    "ego"
+  ],
+  "contact": [
+    "academia@sharpa.com"
+  ],
+  "reference": {
+    "paper": "SharpaDex v1.0: Large-Scale Bimanual Dexterous Manipulation Demonstrations",
+    "website": "https://sharpadex.sharpa.com.cn/",
+    "authors": "Sharpa"
+  },
+  "code_trigger": ""
+}

@@ -1,0 +1,140 @@
+{
+  "name": "3DTacDex_OXT",
+  "url": [
+    "https://huggingface.co/datasets/kingchou007/3DTacDex_OXT"
+  ],
+  "version": "1.0.2",
+  "description": "A real-world visuo-tactile dexterous manipulation dataset collected with a right LEAP hand on a JAKA MiniCobo arm. It contains 47,124 unique frames in 328 continuous segments across assembly, object flipping, box opening, and free interaction, with two fixed RGB camera views, arm and hand joint states, wrist poses, and eight PaXini tactile pads (15 tri-axial taxels per pad). Eleven source/version groups and the PlayData train/test split are preserved.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "PaXini"
+  ],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 328,
+  "frame": 47124,
+  "label": [],
+  "contact": [
+    "kingchou007@gmail.com"
+  ],
+  "reference": {
+    "title": "Canonical Representation and Force-Based Pretraining of 3D Tactile for Dexterous Visuo-Tactile Policy Learning",
+    "authors": "Tianhao Wu, Jinzhou Li, Jiyao Zhang, Mingdong Wu, Hao Dong",
+    "paper": "https://arxiv.org/abs/2409.17549",
+    "website": "https://3dtacdex.github.io/",
+    "code": "https://github.com/tianhaowuhz/3dtacdex",
+    "venue": "ICRA 2025",
+    "additional_papers": [
+      {
+        "title": "Adaptive Visuo-Tactile Fusion with Predictive Force Attention for Dexterous Manipulation",
+        "authors": "Jinzhou Li, Tianhao Wu, Jiyao Zhang, Zeyuan Chen, Haotian Jin, Mingdong Wu, Yujun Shen, Yaodong Yang, Hao Dong",
+        "paper": "https://arxiv.org/abs/2505.13982",
+        "website": "https://adaptac-dex.github.io/",
+        "code": "https://github.com/kingchou007/adaptac-dex",
+        "venue": "IROS 2025"
+      }
+    ]
+  },
+  "code_trigger": "",
+  "institution": "Peking University",
+  "institution_logo": "institution_PKU.png",
+  "sensor_details": {
+    "PaXini": {
+      "family": "PX-6AX GEN1",
+      "variants": [
+        {
+          "role": "fingertip",
+          "model": "PX6AX-GEN1-DP-S2716",
+          "dataset_channels": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "product_url": "https://mall.paxini.com/product/itpu/66f29633a39ea3c8f1b5425a?skuId=66f29d6e3755b16946f89c44",
+          "image": "sensor_PaXini.png"
+        },
+        {
+          "role": "fingerpulp",
+          "model": "PX6AX-GEN1-IP-S2516",
+          "dataset_channels": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "product_url": "https://mall.paxini.com/product/itpu/66f29633a39ea3c8f1b5425a?skuId=66f618efd19895dba5d10cb3",
+          "image": "sensor_PaXini_fingerpulp.png"
+        }
+      ]
+    }
+  },
+  "metadata_notes": {
+    "label": "No applicable umi/ego/with-supp labels: fixed external cameras, robotic dexterous hand, and no supplementary body joints or out-of-MTTS tactile groups.",
+    "version": "1.0.2 corrects tactile types to matrix without changing values, uses an English-only metadata record and an empty code_trigger, and targets the 3DTacDex_OXT repository and directory. The 1.0.1 wrist correction is retained and is not applied again.",
+    "license": "MIT applies to the dataset and original repository code/documentation. Third-party institution logos and sensor product images retain their respective rights.",
+    "wrist_pose": {
+      "name": "FTP-1 right dexterous-hand wrist",
+      "reference_frame": "JAKA robot base (Link_0)",
+      "origin": "LEAP base / wrist mounting origin, coincident with Link_6 origin in the source URDF",
+      "position_units": "meters",
+      "orientation_representation": "XYZ rotation vector, radians (not Euler angles)",
+      "axes": {
+        "x": "right (-LEAP base y)",
+        "y": "palmward (+LEAP base x)",
+        "z": "extended-finger direction (+LEAP base z)"
+      },
+      "transform": "R_new = R_flange @ R_mount; p_new = p_flange",
+      "R_mount": [
+        [
+          0.8248857133384502,
+          0.00045016311622800287,
+          0.565299351921869
+        ],
+        [
+          0.5652995311603543,
+          -0.0006568785268336597,
+          -0.8248854517934504
+        ],
+        [
+          0.0,
+          0.9999996829318347,
+          -0.0007963267107332916
+        ]
+      ],
+      "t_mount_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "urdf_mount_rpy_rad": [
+        3.141592653589793,
+        -1.57,
+        -0.97
+      ],
+      "leap_base_to_ftp1": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "source_urdf": "https://github.com/tianhaowuhz/3dtacdex/blob/a4a367514ee25c4ad43eb2400cac0141bcb85331/diffusion_policy/real_world/fk/jakamini_leaphand_ori.urdf",
+      "source_urdf_sha256": "3e7d5d88c40e26938d2fedd12d1cbebabe2d891c0153be20baf2897e05ebea74",
+      "note": "Hand-attached axes; both cameras are fixed external cameras. No camera extrinsics or calibrated palm-center offset is inferred. Raw source fields retain their original frames and units."
+    },
+    "tactile_representation": "right_tactile_data_fingers has shape (T,8,15,3): time, pad, taxel index, original three sensor axes. right_tactile_type_fingers is matrix. The taxel/axis matrix preserves source order; its last axis is not RGB and the two per-pad axes are not a claimed 15-by-3 spatial grid."
+  },
+  "license": "MIT"
+}

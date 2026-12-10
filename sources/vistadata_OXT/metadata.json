@@ -1,0 +1,27 @@
+{
+  "name": "vistadata_OXT",
+  "url": [
+    "https://huggingface.co/datasets/KLHWONG/vistadata_OXT"
+  ],
+  "version": "1.0.3",
+  "description": "VistaData: contact-rich Franka demonstrations with GelSight Mini tactile RGB. Unimanual tasks: erasing, pencil insertion, and USB insertion, with the sensor on the left fingertip and a wrist Orbbec Gemini 335. Bimanual task: unscrewing a coffee jar with dual Franka arms; the sensor is on the right arm's left fingertip, with left/right wrist Gemini 335 cameras and a third-person RealSense D435. All four tasks use the FTP-1 gripper data contract.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 313,
+  "frame": 24982,
+  "label": [],
+  "contact": [
+    "klhwong3@link.cuhk.edu.hk"
+  ],
+  "reference": {
+    "paper": "Equivariant Visual-Tactile Diffusion Policy for Contact-Rich Manipulation",
+    "website": "https://vista-paper.github.io/",
+    "authors": "Wong Lik Hang Kenny, Yiyao Ma, Xiu-Shen Wei, Zelong Tan, Zhuheng Song, Dongsheng Xie, Kai Chen, Qi Dou"
+  },
+  "code_trigger": ""
+}

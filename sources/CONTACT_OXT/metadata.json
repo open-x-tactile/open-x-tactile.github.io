@@ -1,0 +1,29 @@
+{
+  "name": "CONTACT",
+  "url": [
+    "https://huggingface.co/datasets/Adeesh09/CONTACT_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Visuo-tactile demonstrations from the CONTACT paper (IROS 2026) on a Franka Panda parallel-jaw gripper with a GelSight R1.5 sensor: five simulated rigid-body disassembly tasks (IsaacGym with TacSL) and seven real-world sets (loose plug, loose plug in dim light, tight plug, lidded plug, push tab, clip, clip in dim light) collected by SpaceMouse teleoperation, with front and wrist RGB, tactile RGB, and tactile force field at 10 Hz.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_array": [
+    "GelSightWedgeR1.5"
+  ],
+  "sensor_state": [],
+  "task": 12,
+  "trajectory": 601,
+  "frame": 74202,
+  "label": [],
+  "contact": [
+    "desai274@purdue.edu"
+  ],
+  "reference": {
+    "paper": "CONTACT: CONtact-aware TACTile Learning for Robotic Disassembly",
+    "website": "https://vict0rhu.github.io/CONTACT-Website/",
+    "authors": "Yosuke Saka, Jyun-Chi Hu, Adeesh Desai, Zhiyuan Zhang, Bihao Zhang, Quan Khanh Luu, Md Rakibul Islam Prince, Minghui Zheng, Yu She."
+  },
+  "code_trigger": ""
+}

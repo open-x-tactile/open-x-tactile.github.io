@@ -1,0 +1,30 @@
+{
+  "name": "MedTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/XingyuanZhou/MedTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Tactile manipulation demonstrations collected through human-hand XR teleoperation on a Unitree G1 with bilateral Inspire FTP hands. Tasks cover grasping bottles, gauze, and aluminum boxes. Data include head-view RGB, joint feedback and targets, tactile matrices, timestamps, and model-derived wrist and camera poses.",
+  "type": "dexhand",
+  "sensor_image": [],
+  "sensor_array": [
+    "InspireHand"
+  ],
+  "sensor_state": [],
+  "task": 3,
+  "trajectory": 348,
+  "frame": 90881,
+  "label": [
+    "ego",
+    "with-supp"
+  ],
+  "contact": [
+    "xz3428@nyu.edu"
+  ],
+  "reference": {
+    "paper": "RoboAssist: Interactive Human-Humanoid Planning for Long-Horizon Surgical Assistance",
+    "website": "https://roboassist.github.io/",
+    "authors": "Jingwei Jia, Keyu Zhou, Jiewei Wang, Peisen Xu, Xingyuan Zhou, Liang Wang, Jiming Chen, Gaofeng Li, Jin Wang, Shunlei Li"
+  },
+  "code_trigger": ""
+}

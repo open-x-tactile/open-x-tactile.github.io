@@ -1,0 +1,35 @@
+{
+  "name": "ChemicalTac_OXT",
+  "url": [
+    "https://huggingface.co/datasets/ChemicalTac/ChemicalTac_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Bimanual chemical laboratory manipulation recordings with two xArm arms, a left gripper instrumented with two Paxini pads and a right SharpaWave hand. Six tasks; success/fail episodes exported separately. Original timestamps, sensor values and validity masks are retained.",
+  "type": "dexhand",
+  "sensor_image": [
+    "SharpaWave"
+  ],
+  "sensor_array": [
+    "Paxini"
+  ],
+  "sensor_state": [
+    "SharpaWave"
+  ],
+  "task": 6,
+  "trajectory": 655,
+  "frame": 1189628,
+  "label": [
+    "with-supp"
+  ],
+  "contact": [
+    "peihz25@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "",
+    "website": "",
+    "authors": "Tsinghua University"
+  },
+  "code_trigger": "",
+  "institution": "Tsinghua University",
+  "license": "cc-by-nc-4.0"
+}

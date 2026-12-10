@@ -1,0 +1,28 @@
+{
+  "name": "ViTacMotor_OXT",
+  "url": [
+    "https://modelscope.cn/datasets/SHENGQIXU/ViTacMotor_OXT"
+  ],
+  "version": "0.1.0",
+  "description": "Single-arm ALOHA tactile manipulation data in FTP-1-compatible Zarr format. Cylinder collection, testtube collection, and blackboard wiping use Daimon; pencil sharpening uses Xense.",
+  "type": "gripper",
+  "sensor_image": [
+    "Daimon",
+    "Xense"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 4,
+  "trajectory": 241,
+  "frame": 92700,
+  "label": [],
+  "contact": [
+    "25113050149@m.fudan.edu.cn"
+  ],
+  "reference": {
+    "paper": "Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation",
+    "website": "https://shengqi77.github.io/Seeing-Touch-from-Motion/",
+    "authors": "Shengqi Xu et al."
+  },
+  "code_trigger": ""
+}

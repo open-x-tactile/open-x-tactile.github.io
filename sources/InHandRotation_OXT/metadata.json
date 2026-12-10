@@ -1,0 +1,28 @@
+{
+  "name": "InHandRotation_OXT",
+  "url": [
+    "https://huggingface.co/datasets/Kitval/InHandRotation_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Real-world rollouts of sim-to-real RL in-hand rotation (finger-gaiting) policies on a custom palm-up 4-finger hand built from LEAP Hand finger modules (16 DoF), with TacTip-family marker-based optical tactile sensors on all four fingertips. 10 household objects x 2 policy variants (proprioception + tactile depth/flow, proprioception + tactile depth), 30 s per episode at 10 Hz. Each step contains a fixed external RGB view, 16-D joint positions and the four raw tactile camera images.",
+  "type": "dexhand",
+  "sensor_image": [
+    "TacTipFingertip"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 20,
+  "trajectory": 20,
+  "frame": 6000,
+  "label": [],
+  "contact": [
+    "ub19065@bristol.ac.uk",
+    "yijiong.lin@bristol.ac.uk"
+  ],
+  "reference": {
+    "paper": "TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation",
+    "website": "https://arxiv.org/abs/2611.07881",
+    "authors": "Yijiong Lin, Wenhao He, Toby Jack, Max Yang, Haoran Li, Nathan F. Lepora."
+  },
+  "code_trigger": ""
+}

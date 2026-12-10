@@ -1,0 +1,9 @@
+{
+    "uniqueSensorCount": 55,
+    "taskCounts": {
+        "OpenNeoData_OXT": 24,
+        "EgoTac_OXT": 1,
+        "InHandRotation_OXT": 1,
+        "ViTacPhys_OXT": 1
+    }
+}

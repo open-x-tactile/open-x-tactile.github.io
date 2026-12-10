@@ -1,0 +1,27 @@
+{
+  "name": "FTP1_VLA_Touch_OXT",
+  "url": [
+    "https://huggingface.co/datasets/oxt-placeholder/FTP1_VLA_Touch_OXT"
+  ],
+  "version": "1.0.0",
+  "description": "Open-Sourced tactile manipulation data from VLA_Touch paper, processed by FTP-1 project. The OXT release URL is a placeholder. The original data are available at https://huggingface.co/datasets/MJJJJ1064/FTP-1-Dataset/tree/main/VLA_touch.",
+  "type": "gripper",
+  "sensor_image": [
+    "GelSightMini"
+  ],
+  "sensor_array": [],
+  "sensor_state": [],
+  "task": 6,
+  "trajectory": 380,
+  "frame": 28272,
+  "label": [],
+  "contact": [
+    "ycb24@mails.tsinghua.edu.cn"
+  ],
+  "reference": {
+    "paper": "VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback",
+    "website": "https://jxbi1010.github.io/vla-touch-gh-pages/",
+    "authors": "Jianxin Bi, Kevin Yuchen Ma, Ce Hao, Mike Zheng Shou, Harold Soh."
+  },
+  "code_trigger": ""
+}

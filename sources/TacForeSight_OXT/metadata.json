@@ -1,0 +1,32 @@
+{
+  "name": "TacForeSight_OXT",
+  "url": [
+    "https://www.modelscope.cn/datasets/zangyujie/TacForeSight_OXT"
+  ],
+  "version": "1.0.0-rc3",
+  "description": "TacForesight robotic manipulation recordings with 320x240 RGB, 30 Hz aligned end-effector pose, gripper state, two Xense tactile pads and available wrist force/torque. This release excludes unreadable source episodes, confirmed wrist-wrench freezes, and gap-separated segments shorter than 15 frames.",
+  "type": "gripper",
+  "sensor_image": [],
+  "sensor_array": [
+    "Xense"
+  ],
+  "sensor_state": [
+    "XArmWristFT",
+    "Xense"
+  ],
+  "task": 44,
+  "trajectory": 3372,
+  "frame": 1420322,
+  "label": [
+    "umi"
+  ],
+  "contact": [
+    "zangyujie@u.nus.edu"
+  ],
+  "reference": {
+    "paper": "TacForeSight: Force-Guided Tactile World Model for Contact-Rich Manipulation (https://arxiv.org/abs/2606.11184)",
+    "website": "https://arxiv.org/abs/2606.11184",
+    "authors": "Yujie Zang, Yuhang Zheng, Xian Nie, Yupeng Zheng, Shuai Tian, Songen Gu, Chen Gao, Zining Wang, Shuicheng Yan, Wenchao Ding."
+  },
+  "code_trigger": ""
+}
